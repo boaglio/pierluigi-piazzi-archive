@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Build README.md (pt-BR), README.en.md, docs/index.html (pt-BR) and docs/en.html
-from data/videos.tsv. Offline: run scripts/fetch.py refresh first to update the data."""
+"""Build README.md (pt-BR), README.en.md, docs/index.html (pt-BR), docs/en.html and one
+transcript page per video and language (docs/t/<id>.html, docs/t/<id>.en.html) from data/.
+Offline: run scripts/fetch.py first to update the data."""
 import csv
 import html
+import json
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://boaglio.github.io/pierluigi-piazzi-archive/"
@@ -30,7 +33,14 @@ TXT = {
         date_note="As datas são de publicação no YouTube, não necessariamente da gravação (muitos vídeos "
                   "foram publicados após a morte dele, em 2015). Várias palestras foram republicadas "
                   "por canais diferentes; todas as cópias foram mantidas.",
-        cols=("#", "Foto", "Vídeo", "Data", "Visualizações / Curtidas"),
+        cols=("#", "Foto", "Vídeo", "Data", "Visualizações / Curtidas", "Resumo breve", "Resumo",
+              "Transcrição"),
+        read="Ler resumo", open_t="Abrir", watch="Assistir no YouTube", back="Voltar à lista",
+        t_title="Transcrição", s_title="Resumo",
+        t_note="Transcrição automática gerada pelo YouTube, em português, sem revisão: pode conter erros "
+               "e não tem pontuação. Clique num horário para abrir o vídeo naquele ponto.",
+        s_note="Resumo escrito com IA a partir da transcrição automática.",
+        no_t="Este vídeo não tem legendas no YouTube, então não há transcrição.",
         views="visualizações", likes="curtidas", na="n/d", hidden="oculto",
         date=lambda d: f"{d[6:]}/{d[4:6]}/{d[:4]}"),
     "en": dict(
@@ -48,7 +58,14 @@ TXT = {
         date_note="Dates are when the video was published on YouTube, not necessarily when it was "
                   "recorded (many were uploaded after his death in 2015). Several talks were "
                   "re-uploaded by different channels; all copies are kept.",
-        cols=("#", "Photo", "Video", "Date", "Views / Likes"),
+        cols=("#", "Photo", "Video", "Date", "Views / Likes", "Brief summary", "Summary",
+              "Transcript"),
+        read="Read summary", open_t="Open", watch="Watch on YouTube", back="Back to the list",
+        t_title="Transcript", s_title="Summary",
+        t_note="Automatic YouTube captions in Portuguese (the language of the video), unreviewed: they may "
+               "contain errors and have no punctuation. Click a timestamp to open the video at that point.",
+        s_note="AI-written summary based on the automatic transcript.",
+        no_t="This video has no captions on YouTube, so there is no transcript.",
         views="views", likes="likes", na="n/a", hidden="hidden",
         date=lambda d: f"{d[:4]}-{d[4:6]}-{d[6:]}"),
 }
@@ -59,7 +76,20 @@ def load():
         rows = list(csv.DictReader(f, delimiter="\t"))
     rows.sort(key=lambda r: (r["upload_date"], r["title"]))
     updated = open(os.path.join(ROOT, "data", "updated.txt")).read().strip()
+    for r in rows:
+        sp = os.path.join(ROOT, "data", "summaries", f"{r['id']}.json")
+        r["summ"] = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
+        tp = os.path.join(ROOT, "data", "transcripts", f"{r['id']}.txt")
+        r["transcript"] = open(tp, encoding="utf-8").read() if os.path.exists(tp) else ""
     return rows, updated
+
+
+def tpage(r, lang):
+    return f"t/{r['id']}.html" if lang == "pt" else f"t/{r['id']}.en.html"
+
+
+def paras(text):
+    return "".join(f"<p>{html.escape(p.strip())}</p>" for p in text.split("\n\n") if p.strip())
 
 
 def dur(sec):
@@ -76,7 +106,7 @@ def nice_date(iso, T):
     return T["date"](iso.replace("-", ""))
 
 
-def row_html(i, r, T):
+def row_html(i, r, T, lang, base):
     url = f"https://www.youtube.com/watch?v={r['id']}"
     t, c = html.escape(r["title"]), html.escape(r["channel"])
     return (f'<tr><td>{i}</td>'
@@ -84,7 +114,18 @@ def row_html(i, r, T):
             f'width="200" alt="{t}" loading="lazy"></a></td>'
             f'<td><a href="{url}" {NT}><b>{t}</b></a><br><sub>{c} · {dur(r["duration_sec"])}</sub></td>'
             f'<td>{T["date"](r["upload_date"])}</td>'
-            f'<td>👁️ {num(r["views"], T["na"], T["sep"])}<br>👍 {num(r["likes"], T["hidden"], T["sep"])}</td></tr>')
+            f'<td>👁️ {num(r["views"], T["na"], T["sep"])}<br>👍 {num(r["likes"], T["hidden"], T["sep"])}</td>'
+            f'<td>{summ_cell(r, lang, "brief")}</td><td>{summ_cell(r, lang, "summary", T)}</td>'
+            f'<td><a href="{base}{tpage(r, lang)}" {NT}>📄 {T["open_t"]}</a></td></tr>')
+
+
+def summ_cell(r, lang, kind, T=None):
+    text = r["summ"].get(lang, {}).get(kind, "")
+    if not text:
+        return "—"
+    if kind == "brief":
+        return html.escape(text)
+    return f'<details><summary>{T["read"]}</summary>{paras(text)}</details>'
 
 
 def split(rows):
@@ -113,7 +154,7 @@ def readme(rows, updated, T, lang):
     for anchor, heading, items in (("long", T["long"], long_), ("short", T["short"], short)):
         L += [f'<a id="{anchor}"></a>', "", f"## {heading}", "", "<table>",
               "<tr>" + "".join(f"<th>{c}</th>" for c in T["cols"]) + "</tr>"]
-        L += [row_html(i, r, T) for i, r in enumerate(items, 1)]
+        L += [row_html(i, r, T, lang, SITE) for i, r in enumerate(items, 1)]
         L += ["</table>", ""]
     return "\n".join(L)
 
@@ -148,6 +189,16 @@ td:nth-child(4),td:nth-child(5){white-space:nowrap;font-variant-numeric:tabular-
 td b{font-weight:600}
 td a{text-decoration:none}
 td a:hover b{text-decoration:underline}
+td:nth-child(6){min-width:200px;font-size:14px}
+td:nth-child(7){min-width:120px;font-size:14px}
+details summary{cursor:pointer;color:var(--accent);font-weight:600;white-space:nowrap}
+details[open]{min-width:340px}
+details p{margin:8px 0}
+.player{position:relative;padding-top:56.25%;margin:16px 0 8px;border-radius:10px;overflow:hidden;background:#000}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.transcript p{margin:0 0 12px}
+.transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
+.meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 """
@@ -180,15 +231,57 @@ def page(rows, updated, T, lang):
     for anchor, heading, items in (("long", T["long"], long_), ("short", T["short"], short)):
         out += [f'<h2 id="{anchor}">{heading}</h2>', "<table>",
                 "<tr>" + "".join(f"<th>{c}</th>" for c in T["cols"]) + "</tr>"]
-        out += [row_html(i, r, T) for i, r in enumerate(items, 1)]
+        out += [row_html(i, r, T, lang, "") for i, r in enumerate(items, 1)]
         out += ["</table>"]
     out += [f'<footer><a href="{readme_url}" {NT}>GitHub</a></footer>', "</div>\n</body>\n</html>\n"]
     return "\n".join(out)
 
 
+def transcript_page(r, T, lang):
+    vid, url = r["id"], f"https://www.youtube.com/watch?v={r['id']}"
+    t = html.escape(r["title"])
+    other = (f'🇧🇷 <b>Português</b> &nbsp;|&nbsp; 🇺🇸 <a href="{vid}.en.html">English</a>' if lang == "pt"
+             else f'🇧🇷 <a href="{vid}.html">Português</a> &nbsp;|&nbsp; 🇺🇸 <b>English</b>')
+    back = "../index.html" if lang == "pt" else "../en.html"
+
+    def ts_link(m):
+        h, mi, se = map(int, m.group(1).split(":"))
+        sec = h * 3600 + mi * 60 + se
+        label = m.group(1) if h else f"{mi}:{se:02d}"
+        return f'<a class="ts" href="{url}&amp;t={sec}s" {NT}>{label}</a>'
+
+    body = []
+    for p in r["transcript"].split("\n\n"):
+        if p.strip():
+            body.append("<p>" + re.sub(r"^\[(\d+:\d\d:\d\d)\]", ts_link, html.escape(p.strip())) + "</p>")
+    summ = r["summ"].get(lang, {})
+    out = [f'<!DOCTYPE html>\n<html lang="{T["html_lang"]}">\n<head>\n<meta charset="utf-8">',
+           '<meta name="viewport" content="width=device-width, initial-scale=1">',
+           f'<title>{T["t_title"]}: {t}</title>', f"<style>{CSS}</style>\n</head>\n<body>\n<div class=\"wrap\">",
+           "<!-- Generated by scripts/build.py from data/. Do not edit by hand. -->",
+           f'<div class="lang">{other}</div>', f'<p><a href="{back}">← {T["back"]}</a></p>',
+           f"<h1>{t}</h1>",
+           f'<p class="meta">{html.escape(r["channel"])} · {dur(r["duration_sec"])} · {T["date"](r["upload_date"])} · '
+           f'<a href="{url}" {NT}>{T["watch"]}</a></p>',
+           f'<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{t}" '
+           'allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>']
+    if summ.get("summary"):
+        out += [f'<h2>{T["s_title"]}</h2>', f'<p><b>{html.escape(summ.get("brief", ""))}</b></p>',
+                paras(summ["summary"]), f'<p class="note">{T["s_note"]}</p>']
+    out += [f'<h2>{T["t_title"]}</h2>']
+    out += ([f'<p class="note">{T["t_note"]}</p>', '<div class="transcript">'] + body + ["</div>"]
+            if body else [f'<p class="note">{T["no_t"]}</p>'])
+    out += [f'<footer><a href="{back}">← {T["back"]}</a></footer>', "</div>\n</body>\n</html>\n"]
+    return "\n".join(out)
+
+
 def main():
     rows, updated = load()
-    os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "docs", "t"), exist_ok=True)
+    for lang, T in TXT.items():
+        for r in rows:
+            with open(os.path.join(ROOT, "docs", tpage(r, lang)), "w", encoding="utf-8") as f:
+                f.write(transcript_page(r, T, lang))
     for lang, T in TXT.items():
         with open(os.path.join(ROOT, T["readme"]), "w", encoding="utf-8") as f:
             f.write(readme(rows, updated, T, lang))

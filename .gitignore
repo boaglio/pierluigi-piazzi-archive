@@ -1,2 +1,3 @@
 data/candidates.tsv
 __pycache__/
+.claude/

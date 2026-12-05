@@ -2,6 +2,7 @@
 """Fetch YouTube data for the Pierluigi Piazzi archive (needs yt-dlp and network).
 
   python3 scripts/fetch.py search    # find new videos -> data/candidates.tsv (to review)
+  python3 scripts/fetch.py transcripts  # download captions of included videos -> data/transcripts/<id>.txt
   python3 scripts/fetch.py refresh   # re-read metadata, views and likes of every ID in
                                      # data/include.txt -> data/videos.tsv
 """
@@ -93,6 +94,55 @@ def refresh():
     print(f"{len(info)}/{len(ids)} videos written to data/videos.tsv")
 
 
+def json3_to_text(path, para_sec=60):
+    """YouTube json3 captions -> paragraphs of ~para_sec seconds, each starting with [h:mm:ss]."""
+    events = json.load(open(path, encoding="utf-8")).get("events", [])
+    paras, cur, start = [], [], None
+    for ev in events:
+        words = "".join(s.get("utf8", "") for s in ev.get("segs") or []).replace("\n", " ").strip()
+        if not words:
+            continue
+        t = ev.get("tStartMs", 0) // 1000
+        if start is None:
+            start = t
+        if t - start >= para_sec and cur:
+            paras.append((start, " ".join(cur)))
+            cur, start = [], t
+        cur.append(words)
+    if cur:
+        paras.append((start, " ".join(cur)))
+    stamp = lambda s: f"{s // 3600}:{s // 60 % 60:02d}:{s % 60:02d}"
+    return "\n\n".join(f"[{stamp(s)}] {' '.join(p.split())}" for s, p in paras) + "\n"
+
+
+def transcripts():
+    """Download Portuguese captions for included videos that have no transcript yet."""
+    tdir = os.path.join(DATA, "transcripts")
+    os.makedirs(tdir, exist_ok=True)
+    todo = [i for i in read_ids("include.txt")
+            if not os.path.exists(os.path.join(tdir, f"{i}.txt"))]
+    tmp = os.path.join(tdir, ".tmp")
+    os.makedirs(tmp, exist_ok=True)
+    missing = []
+    for n, i in enumerate(todo, 1):
+        ytdlp(["--write-auto-subs", "--write-subs", "--sub-langs", "pt-orig,pt,pt-BR",
+               "--sub-format", "json3", "-o", os.path.join(tmp, "%(id)s.%(ext)s"),
+               f"https://www.youtube.com/watch?v={i}"])
+        src = next((os.path.join(tmp, f"{i}.{l}.json3") for l in ("pt-orig", "pt", "pt-BR")
+                    if os.path.exists(os.path.join(tmp, f"{i}.{l}.json3"))), None)
+        if src:
+            with open(os.path.join(tdir, f"{i}.txt"), "w", encoding="utf-8") as f:
+                f.write(json3_to_text(src))
+        else:
+            missing.append(i)
+        for fn in os.listdir(tmp):
+            os.remove(os.path.join(tmp, fn))
+        print(f"[{n}/{len(todo)}] {i} {'ok' if src else 'NO CAPTIONS'}", flush=True)
+    os.rmdir(tmp)
+    print(f"{len(todo) - len(missing)} transcript(s) saved; no captions for: {' '.join(missing) or '-'}")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
-    {"search": search, "refresh": refresh}.get(cmd, lambda: sys.exit(__doc__))()
+    {"search": search, "refresh": refresh, "transcripts": transcripts}.get(
+        cmd, lambda: sys.exit(__doc__))()
