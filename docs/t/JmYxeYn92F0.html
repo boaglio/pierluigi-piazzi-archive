@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Nova Stella - Leitura e Inteligência -10ª Temporada - PGM 06</h1>
 <p class="meta">TVPUC · 28:08 · 08/04/2014 · <a href="https://www.youtube.com/watch?v=JmYxeYn92F0" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2014">2014</a><a class="tag" href="../index.html?tag=tv">TV</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=intelligence">Inteligência</a><a class="tag" href="../index.html?tag=reading">Leitura</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/JmYxeYn92F0" title="Nova Stella - Leitura e Inteligência -10ª Temporada - PGM 06" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Programa Nova Stella da TV PUC (2014) em que Piazzi conversa com um ex-aluno sobre como ler por prazer desenvolve a inteligência.</b></p>
 <p>No programa Nova Stella, da TV PUC São Paulo, gravado no MIS, o apresentador, historiador da física e ex-livreiro da Livraria Belas Artes, recebe Piazzi e conta que foi seu aluno no cursinho Anglo nos anos 1970. Lembra que Piazzi o incentivou a cursar física e lhe disse que, para sobreviver, poderia vender livros, o que ambos acabaram fazendo, Piazzi com a editora Aleph. O tema é leitura e inteligência.</p><p>Piazzi parte da premissa de que inteligência se aprende: estudos com filhos adotivos mostrariam que pesa o ambiente, não a genética. Cita a pesquisa feita pela revista La Recherche num processo movido por astrólogos, em que os nascidos no inverno francês tinham QI mais alto, o que atribui ao maior convívio com os pais. Explica que a inteligência é proporcional à densidade de ligações entre neurônios e que, ao aprender, o cérebro muda o próprio hardware, por isso mesmo adultos podem ficar mais inteligentes. Repete a história da pedagoga de Brasília que desdenhou o título &#x27;Aprendendo Inteligência&#x27;.</p><p>Para ele, leitor é quem lê com paixão e cria um mundo interior, razão pela qual o livro parece melhor que o filme; menciona sua irritação com o autor de &#x27;Crônicas de Gelo e Fogo&#x27;. A escola, diz, gera ódio à leitura ao impor clássicos como Dom Casmurro a crianças de 12 anos; ele se tornou leitor aos 9 anos com Arthur C. Clarke. Cita números sobre queda de leitores no Brasil e observa que alunos de cursinho não conseguiam transformar o enunciado de física numa imagem mental, contando a piada do aluno que fechou os olhos e viu tudo escuro. Afirma que telas antes dos 4 anos prejudicam essa capacidade.</p><p>Conta que uma escola do interior conseguiu leitores adotando Harry Potter, e o apresentador relata a inauguração de bibliotecas em pequenas cidades. Piazzi lembra que aprendeu a ler em inglês com um livro da série Fundação, de Isaac Asimov, e explica que vocabulário passivo e ativo ficam em regiões cerebrais diferentes. Cita o PISA: os melhores alunos passam menos tempo na internet e leem livros não indicados pela escola. Descreve escolas que oferecem um &#x27;leque do mês&#x27; de livros e dão nota pelo número de colegas convencidos a ler, e a palestra em que pediu aos alunos que amam ler para &#x27;adotar um verme&#x27;. O programa termina com a frase de Darcy Ribeiro de que a crise da educação é um projeto.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

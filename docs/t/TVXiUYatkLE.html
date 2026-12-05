@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>PALESTRA - PROFESSOR PIERLUIGI PIAZZI - PARTE 08</h1>
 <p class="meta">eniactv5 · 9:34 · 14/12/2009 · <a href="https://www.youtube.com/watch?v=TVXiUYatkLE" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2009">2009</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=sci-fi">Ficção científica</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TVXiUYatkLE" title="PALESTRA - PROFESSOR PIERLUIGI PIAZZI - PARTE 08" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Parte final de palestra de 2009 em que Piazzi defende criar o prazer pela leitura dando liberdade de escolha, com a história do filho Adriano.</b></p>
 <p>Oitava e última parte de uma palestra de Piazzi para educadores, publicada em 2009.</p><p>Ele afirma que a escola brasileira é especialista em criar o ódio pela leitura ao impor clássicos a adolescentes de 14 anos, e que o prazer de ler nasce da liberdade de escolha, mesmo que seja para ler Crepúsculo, que ele próprio não conseguiu terminar. Conta a história do filho Adriano, que aos 15 anos disse odiar ler. Piazzi lhe propôs começar livros e largá-los assim que ficassem chatos até encontrar &quot;o seu livro&quot;; na oitava tentativa ele achou &quot;O Hobbit&quot;, depois devorou &quot;O Senhor dos Anéis&quot;, &quot;As Brumas de Avalon&quot;, Sherlock Holmes, a trilogia &quot;Fundação&quot; de Asimov e &quot;O Fim da Infância&quot; de Clarke. Hoje, diz, Adriano fala vários idiomas e é diretor de uma editora.</p><p>Defende que criar leitores é dever de todos os professores, não só dos de português, e que o professor precisa ler primeiro, como na instrução de pôr a máscara de oxigênio antes de ajudar a criança. Lê o e-mail de Paula, de Salvador, sempre a melhor aluna da sala e reprovada várias vezes no vestibular por ter estudado só para tirar nota. Encerra dizendo que, se tivesse de resumir a palestra em cinco palavras, seriam &quot;aula dada, aula estudada hoje&quot;, e em uma só, &quot;leia&quot;.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

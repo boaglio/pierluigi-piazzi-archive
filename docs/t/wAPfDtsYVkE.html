@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Palestra Prof Pierluigi Piazzi no V Seminário do Magistério do Simpasso em 2014</h1>
 <p class="meta">Simpasso · 2:06:03 · 23/01/2024 · <a href="https://www.youtube.com/watch?v=wAPfDtsYVkE" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2024">2024</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a><a class="tag" href="../index.html?tag=parenting">Pais e filhos</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/wAPfDtsYVkE" title="Palestra Prof Pierluigi Piazzi no V Seminário do Magistério do Simpasso em 2014" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra de 2014 no seminário do magistério do Simpasso em que Piazzi propõe transformar alunos em estudantes que estudam a aula no mesmo dia.</b></p>
 <p>Palestra de abertura do V Seminário do Magistério Municipal do Simpasso, em 27 de agosto de 2014, com o tema &quot;Ensinando Inteligência&quot;. Piazzi, com 71 anos e gripado, diz que não vai dar palestra, mas uma aula sobre o cérebro dos professores e dos alunos. Lembra que, quando chegou ao Brasil em 1954, a escola era excelente e a professora ganhava como juiz. Compara o computador, &quot;idiota rápido&quot;, ao cérebro, &quot;gênio lento&quot; equivalente a 15 mil computadores, programado pela linguagem. Daí as &quot;armadilhas da língua&quot;: confundir educar com instruir, político com estadista e, sobretudo, aluno com estudante, a frase que diz ter saído na primeira página da Folha de Londrina.</p><p>Assistir aula é coletivo e passivo; estudar é solitário, ativo e feito escrevendo à mão. Com a tomografia PET, explica que escrever ativa muito mais o cérebro que digitar, que se pode estudar ouvindo música sem letra e que ligar o número à imagem ajuda a memorizar. Descreve cones e bastonetes da retina para afirmar que ler em telas que emitem luz rende bem menos que no papel, critica a troca de cadernos por tablets e elogia o Kindle por imitar o papel. Repete o caso do amigo médico que &quot;estudava&quot; 14 horas lendo e o da mãe cuja filha &quot;estudava de manhã&quot;: a aula serve para entender, a lição de casa para aprender.</p><p>Sustenta que inteligência se aprende, com a curva do QI, o Japão e a pesquisa francesa sobre signos, e faz afirmações polêmicas: que pedagogias baseadas em Vygotsky, Piaget e Paulo Freire &quot;fazem descer a escada&quot;, que a falta de saneamento no primeiro ano de vida causa um &quot;genocídio intelectual&quot; e que a Galinha Pintadinha prejudica bebês. Cita o PISA, a Tunísia e a Finlândia, onde as escolas integrais só dão aula de manhã e à tarde os alunos estudam, como ele mesmo fazia no seminário de Taubaté em 1956.</p><p>Apresenta os três equívocos. O grave é a indisciplina, que atribui ao ECA e às famílias; afirma que o TDAH é em grande parte invenção e que crianças sem rotina recebem ritalina indevidamente, e compara o smartphone à talidomida, citando abstinência digital e o serviço de desintoxicação do Hospital das Clínicas. Defende que quem ensina não deve examinar e que a escola deve formar autodidatas. O muito grave é não ler por prazer: conta &quot;As Areias de Marte&quot;, de Arthur C. Clarke, a conversa com Miguel Nicolelis e o filho Adriano, que achou &quot;O Hobbit&quot; e virou editor. O gravíssimo é estudar para a prova, como o ex-aluno do Largo São Francisco reprovado na OAB. A solução é &quot;aula dada, aula estudada hoje&quot; e oito horas de sono.</p><p>Para fechar, faz um exercício de nariz e orelha com a plateia, que todos entendem mas não conseguem executar, e passa como &quot;tarefa&quot; treiná-lo à noite. Termina com o e-mail de Paula, de Salvador, boa aluna e má estudante, e o conselho de ler qualquer coisa.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

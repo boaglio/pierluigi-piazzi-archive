@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>COMO ESTUDAR E APRENDER - Professor Pier</h1>
 <p class="meta">Memorizando Direito | Neuro Aprendizagem · 38:07 · 2023-08-03 · <a href="https://www.youtube.com/watch?v=2ZIbhD-_XgI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2023">2023</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=computing">Computing</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=brain">Brain</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/2ZIbhD-_XgI" title="COMO ESTUDAR E APRENDER - Professor Pier" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Piazzi lecture on how to study: study is solitary and handwritten, sleep consolidates learning, and the rule is &#x27;lesson given, lesson studied today&#x27;.</b></p>
 <p>Recorded lecture for entrance-exam and civil-service candidates in which Piazzi, then 70, sums up his method. He begins by separating pupil from student: attending class is collective and passive, studying is individual and active. Study groups would not exist, and one only studies by writing by hand; to know what to note, pretend you are preparing a crib sheet. Typing does not work, because the content goes to the computer&#x27;s hard drive, not the brain&#x27;s.</p><p>Using positron emission tomography (PET), he explains that thought can almost be photographed: language and maths light up the left hemisphere and music the right. So he recommends studying to music without lyrics in a language you know, and never with the TV or computer on. The more brain regions light up, the more is recorded, which makes handwriting superior. He tells of a friend who studied 14 hours a day just reading and typing notes on a laptop; after switching to a notebook, the friend said he could no longer forget. He adds that reading on screen gives less than 30% of the retention of paper and that underlining is useless.</p><p>He cites bar-exam failure rates, including among graduates of the University of São Paulo law school, as proof that studying for tests teaches nothing. He divides the brain into cerebellum, limbic system and cortex, which he says equals 15,000 computers. The limbic system works like RAM and does not survive a night&#x27;s sleep; information worked on actively the same day, as in his example of drawing an eight-legged spider on paper, is moved to the cortex during REM sleep. Hence the need for six to eight hours of sleep and the 15-minute lunchtime nap he used when he worked by day and studied physics at USP by night.</p><p>Learning changes the brain&#x27;s hardware, as dendrites form new connections and the person grows smarter. The cycle is circadian: understand, learn and consolidate within 24 hours, one step a day, summed up as &#x27;lesson given, lesson studied today&#x27;. He cites Finland, where full-time schools would hold classes in the morning and study in the afternoon. He recommends 30-minute blocks with 10-minute screen-free breaks, up to about three and a half hours.</p><p>In the Q&amp;A he says there is no technique for learning fast, citing the real man who inspired Rain Man, praises chess and strategy games in moderation, and insists nobody climbs the ladder without reading for pleasure. He shows this by working out the meaning of &#x27;bradypnoea&#x27; and advises starting with Harry Potter to arrive at Machado de Assis.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

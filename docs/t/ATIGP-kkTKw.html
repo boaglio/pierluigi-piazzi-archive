@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>PALESTRA COM PROFESSOR PIERLUGI PIAZZI (PROF. PIER) / WAGNER LIMA</h1>
 <p class="meta">REDE TVI · 1:35:29 · 25/04/2012 · <a href="https://www.youtube.com/watch?v=ATIGP-kkTKw" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2012">2012</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/ATIGP-kkTKw" title="PALESTRA COM PROFESSOR PIERLUGI PIAZZI (PROF. PIER) / WAGNER LIMA" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra de 2012 numa escola paulista em que Piazzi explica como o cérebro aprende e defende &#x27;aula dada, aula estudada hoje&#x27; e ler por prazer.</b></p>
 <p>Palestra gravada pela Rede TVI em 2012 na escola Jeremias Júnior, ligada à Diretoria de Ensino de Miracatu (SP), para alunos, professores e pais. A diretora e a coordenadora Leila, que leu o livro dele em cinco horas e o convidou por e-mail, agradecem a visita voluntária e o apresentam: nascido em Bolonha em 1943, chegou ao Brasil aos 11 anos, foi garçom, confeiteiro, caminhoneiro e topógrafo, e deu aula para cerca de 100 mil alunos.</p><p>Piazzi conta que, ao estudar o cérebro para dar um curso de inteligência artificial, concluiu que o sistema educacional é incompatível com o funcionamento cerebral, e que a solução exige professores, alunos e famílias. O computador é rápido e idiota; o cérebro, lento e gênio, equivalente a 15 mil computadores. Diz que pensamos como falamos e que, numa palestra em inglês, terminou mais cedo por pensar de forma mais sintética. Retoma a frase da Folha de Londrina sobre milhões de alunos e poucos estudantes, cita o PISA e define aula como coletiva e passiva e estudo como solitário, ativo e feito à mão, sem marca-texto, tablet nem leitura em tela. Aula serve para entender, não para aprender. Apresenta seus três livros e diz que só o primeiro já rendeu 63 mil e-mails.</p><p>Descreve a escada da inteligência e três erros do aluno. O grave é conversar na aula, que atribui ao hábito da TV sempre ligada, com histórias do controle remoto que desliga TVs e de um aluno arrogante de escola particular; alerta ainda que o uso excessivo da internet seria comparável a uma dependência química. O muito grave é não ler por prazer: chama quem não gosta de ler de &#x27;verme rastejante no lodo da ignorância&#x27;, pede que os leitores &#x27;adotem um verme&#x27;, critica livros impostos pela escola e conta como o filho Adriano, que odiava ler, achou &#x27;O Hobbit&#x27; na oitava tentativa e hoje dirige uma editora. O gravíssimo é estudar para a prova, ilustrado por uma prova repetida sem aviso uma semana depois, em que a nota máxima caiu de 7 para 3.</p><p>Explica cerebelo, sistema límbico e córtex com os exemplos da bicicleta, do telefone da moça na balada e da aranha de oito patas, e compara o sono REM a salvar da RAM para o HD. Recomenda dormir oito horas, tomar café da manhã com carboidrato, cochilar só 15 minutos e estudar no mesmo dia. Conta a origem do lema do Anglo em 1951 e a parada cardíaca que sofreu em 2001, quando foi reanimado por um ex-aluno médico que atribuía seu sucesso a &#x27;aula dada, aula estudada hoje&#x27;.</p><p>Alerta que essa geração enfrenta explosão demográfica e automação, como o pedágio sem cobrador, e que só a inteligência a tornará valorizada. Lê o e-mail de Paula, de Salvador, faz o exercício de segurar nariz e orelha para mostrar a diferença entre entender e aprender, e encerra pedindo &#x27;aula dada, aula estudada hoje&#x27; e &#x27;leia&#x27;.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

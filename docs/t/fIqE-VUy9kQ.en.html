@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Palestra - Aprendendo inteligencia ( profº Pierluigi Piazzi)</h1>
 <p class="meta">Alexandra Silveira · 37:34 · 2013-02-21 · <a href="https://www.youtube.com/watch?v=fIqE-VUy9kQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2013">2013</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=reading">Reading</a><a class="tag" href="../en.html?tag=exams">Exams</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/fIqE-VUy9kQ" title="Palestra - Aprendendo inteligencia ( profº Pierluigi Piazzi)" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Talk to Adventist school students in which Piazzi distinguishes pupils from students, explains how memory is fixed and preaches &#x27;class given, class studied today&#x27;.</b></p>
 <p>The &#x27;Aprendendo Inteligência&#x27; talk to teenage students at an Adventist school, with music and applause added in editing. Piazzi opens by saying his computer engineering students calculated that the brain equals a network of 15,000 computers, and that everyone is, deep down, a genius. The language that programs it is speech itself: humans think because they speak, and he, who says he speaks five languages and has visited schools in 42 countries, thinks differently in each.</p><p>He repeats the line printed by the Folha de Londrina: Brazil has millions of pupils and very few students. Attending class is collective and passive; studying is solitary and active. There is no such thing as a study group, and one studies only by writing and drawing by hand, as if preparing a &#x27;cheat sheet&#x27;, without typing or using a yellow highlighter. He tells of a colleague who &#x27;studied&#x27; 14 hours a day by reading and taking notes on a computer; Piazzi threw the laptop in the bin, gave him a pencil, and the colleague later wrote that he could no longer forget anything.</p><p>He claims classes are not for learning but for understanding: the teacher explains, and learning happens when the pupil becomes a student at home. He recalls that at Anglo the secret of success, with more than half the places at USP&#x27;s medical school, was not the classes but the third-floor hall where hundreds of students studied in silence. He presents his books, including the one with an unanswered quiz at the end, and the ladder of intelligence, with low steps, which requires three things done right each day.</p><p>He names three mistakes: chatting in class, which harms others; not reading, since he says two out of three questions in the Enem exam have the answer in the question itself, calling those who dislike reading &#x27;worms crawling in the mud of ignorance&#x27; and asking readers to &#x27;adopt a worm&#x27;; and studying for the test, which he calls the cancer of the education system, citing graduates who need prep courses for the bar or medical residency exams.</p><p>He explains the cerebellum, limbic system and cortex with the examples of the bicycle, a walk in Varginha and the eight-legged spider versus the six-legged ant: what is worked on pencil in hand the same day moves to the cortex during sleep. He recommends studying a little but every day, napping no more than 15 minutes and not trading sleep for Facebook. He talks about his travels across Brazil and says this generation is &#x27;unlucky&#x27;: more people and fewer jobs, like bank clerks replaced by ATMs, and only intelligence will open doors. He reads an e-mail from Paula, from Salvador, a top pupil who failed entrance exams, and closes with &#x27;class given, class studied today&#x27; and &#x27;read&#x27;. A final fragment, apparently from another part, discusses studying to music without lyrics in a known language.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

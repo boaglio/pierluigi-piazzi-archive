@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>COMO ESTUDAR E APRENDER - Professor Pier</h1>
 <p class="meta">Memorizando Direito | Neuro Aprendizagem · 38:07 · 03/08/2023 · <a href="https://www.youtube.com/watch?v=2ZIbhD-_XgI" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2023">2023</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=computing">Informática</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/2ZIbhD-_XgI" title="COMO ESTUDAR E APRENDER - Professor Pier" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Aula de Piazzi sobre como estudar: estudo individual e à mão, sono que fixa o aprendido e a regra &#x27;aula dada, aula estudada hoje&#x27;.</b></p>
 <p>Aula gravada para um público de vestibulandos e concurseiros, em que Piazzi, então com 70 anos, resume seu método. Começa distinguindo aluno de estudante: assistir aula é coletivo e passivo, estudar é individual e ativo. Não existiria grupo de estudo, e só se estuda escrevendo à mão; para saber o que anotar, basta fingir que se prepara uma cola. Digitar não serve, pois o conteúdo vai para o HD do computador e não para o do cérebro.</p><p>Com a tomografia por emissão de pósitrons (PET), explica que se pode quase fotografar o pensamento: linguagem e matemática ativam o hemisfério esquerdo e a música o direito. Por isso recomenda estudar ouvindo música sem letra em idioma conhecido, e nunca com TV ou computador ligados. Quanto mais regiões do cérebro se acendem, mais se grava, por isso escrever à mão é superior. Conta o caso de um amigo que estudava 14 horas por dia só lendo e anotando no notebook; ao trocar por caderno, disse que não conseguia mais esquecer. Acrescenta que ler em tela rende menos de 30% do papel e que sublinhar não adianta.</p><p>Cita dados de reprovação no exame da OAB, inclusive de formados no Largo São Francisco, como prova de que estudar para a prova não ensina. Divide o cérebro em cerebelo, sistema límbico e córtex, que equivaleria a 15 mil computadores. O sistema límbico funciona como memória RAM e não sobrevive a uma noite de sono; a informação trabalhada ativamente no mesmo dia, como no exemplo da aranha de oito patas desenhada no papel, é transferida ao córtex durante o sono REM. Daí a necessidade de dormir de seis a oito horas e o cochilo de 15 minutos no almoço que ele usava quando trabalhava de dia e cursava física na USP à noite.</p><p>O aprendizado muda o hardware do cérebro, pois os dendritos criam novas ligações e a pessoa fica mais inteligente. O ciclo é circadiano: entender, aprender e fixar em 24 horas, um degrau por dia, resumido em &#x27;aula dada, aula estudada hoje&#x27;. Cita a Finlândia, onde as escolas de período integral teriam aula de manhã e estudo à tarde. Recomenda blocos de 30 minutos com 10 de descanso, sem telas, até cerca de três horas e meia.</p><p>Nas perguntas, diz que não há técnica para aprender depressa, citando o caso real que inspirou Rain Man, elogia xadrez e jogos de estratégia com moderação e insiste que ninguém sobe a escada sem ler por prazer. Exemplifica deduzindo o significado de &#x27;bradipneia&#x27; e recomenda começar por Harry Potter para chegar a Machado de Assis.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

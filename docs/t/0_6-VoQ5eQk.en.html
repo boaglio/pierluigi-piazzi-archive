@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Aprendendo a Estudar com Prof. Pierluigi Piazzi</h1>
 <p class="meta">Inteligência e Conhecimento · 14:23 · 2023-03-13 · <a href="https://www.youtube.com/watch?v=0_6-VoQ5eQk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2023">2023</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=exams">Exams</a><a class="tag" href="../en.html?tag=brain">Brain</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/0_6-VoQ5eQk" title="Aprendendo a Estudar com Prof. Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Q&amp;A session in which Piazzi gives study advice for university entrance and civil-service exams; the video ends with an advertisement for a third-party course.</b></p>
 <p>Excerpt from a session of viewer questions in which Piazzi answers doubts about studying. For competitive entrance exams such as medicine he recommends at most four or five hours a day of active study, pen in hand, in half-hour blocks with breaks; studying eight hours would make the last hours overwrite the first.</p><p>He distrusts mind maps because students worry more about the technique than the content, citing an American study in which traditional summarising did better. To find what matters, he suggests pretending to prepare a crib sheet; instead of full summaries, note only keywords. For civil-service exams the trick is to become one of the smartest candidates, climbing the ladder gradually.</p><p>Other advice: alternate subjects to rest neural networks, treat debates as useful but not as study, read a text through before rereading and annotating, catch up on missed material at weekends selectively, explain the content to others, review a week later to avoid the &#x27;cannibalisation&#x27; of neural networks, and use pencil and paper, because it is the act of writing that records knowledge.</p><p>The final minutes are not Piazzi: they are an advertisement for Renato Alves&#x27;s memory course and testimonials from its students.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Professores DEVERIAM SABER DISSO - Memorização e Aprendizado Pierluigi</h1>
 <p class="meta">Lugar da Mente · 5:14 · 26/02/2024 · <a href="https://www.youtube.com/watch?v=xeX1vK1YJFw" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2024">2024</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/xeX1vK1YJFw" title="Professores DEVERIAM SABER DISSO - Memorização e Aprendizado Pierluigi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Montagem do canal Lugar da Mente com trechos de Piazzi sobre memória, carga emocional nas aulas, o sono como fixador e o potencial do córtex.</b></p>
 <p>Vídeo editado pelo canal Lugar da Mente, que junta trechos curtos de palestras de Piazzi com breves intervenções de um narrador. Piazzi compara o córtex humano a uma rede de 5.000 computadores e conclui que todos, no fundo, são gênios. Diz que, com quase 100.000 alunos, aprendeu que toda noite o cérebro decide o que vai para o lixo e o que vai para a memória permanente, e que a carga emocional pesa: o aluno lembra da piada do professor e aprende as matérias dos professores simpáticos.</p><p>Ele conta que quatro engenheiros, ao fundar um cursinho há 60 anos, perceberam que a aula de março não poderia se perder até o vestibular de dezembro, e explica que o processo é circadiano. Afirma que alguém estudando 10 horas por dia levaria cerca de quatro séculos para esgotar o córtex, critica o estudo em cima da hora e diz que um pós-graduado de hoje tem nível inferior a um técnico de 40 anos atrás. O vídeo termina com o narrador divulgando uma técnica nos comentários.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Porque vc é reprovado na OAB - Prof Pier</h1>
 <p class="meta">Glauco Copeck XYZ · 19:14 · 08/07/2022 · <a href="https://www.youtube.com/watch?v=SAclKJudY-g" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2022">2022</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=exams">Provas e concursos</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/SAclKJudY-g" title="Porque vc é reprovado na OAB - Prof Pier" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Trecho em que Piazzi atribui a reprovação em massa na OAB ao hábito de estudar para a prova e ensina a estudar pouco, todo dia.</b></p>
 <p>Trecho de palestra voltado a quem presta concursos e o exame da OAB. Piazzi parte do exemplo de um aluno do Largo São Francisco, que passou num vestibular difícil e se formou com boas notas, mas é reprovado na OAB. Cita como números de reprovação 20% dos formados na USP, 40% dos de federais e 82% no Brasil, e atribui isso ao maior erro do estudante brasileiro: estudar para a prova, que monta um &#x27;castelo de cartas&#x27; logo esquecido.</p><p>Com um esquema do cérebro, explica que o cerebelo aprende habilidades como andar de bicicleta para sempre; o sistema límbico, porta de entrada do córtex, guarda o que chama atenção por horas, mas não sobrevive a uma noite de sono; e o córtex, que equivaleria a 15 mil computadores, guarda para sempre. Usando o exemplo da formiga de seis patas e da aranha de oito, defende que a informação recebida na aula seja trabalhada ativamente, de lápis na mão, no mesmo dia, para que o sono REM a transfira ao córtex, como salvar da RAM para o HD.</p><p>Recomenda dormir de seis a oito horas, cochilar 15 minutos no almoço, como ele fazia quando trabalhava de dia e cursava física na USP à noite, fazer a lição de casa no mesmo dia e lembra o lema &#x27;aula dada, aula estudada hoje&#x27;. Afirma que aula serve para entender, não para aprender, e cita a Finlândia. Conclui que o melhor cursinho para a OAB &#x27;dura cinco anos e se chama faculdade de direito&#x27;.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

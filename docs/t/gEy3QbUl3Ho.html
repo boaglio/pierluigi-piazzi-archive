@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Palestra prof Pierluigi Piazzi</h1>
 <p class="meta">Saber diverso · 1:27:45 · 21/04/2015 · <a href="https://www.youtube.com/watch?v=gEy3QbUl3Ho" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2015">2015</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/gEy3QbUl3Ho" title="Palestra prof Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra de cerca de 2010, com perguntas do público, em que Piazzi aponta os três erros do aluno brasileiro e defende estudo diário e leitura por prazer.</b></p>
 <p>Gravação de uma palestra com perguntas do público, de áudio ruim: a transcrição automática está muito truncada e vários trechos são ininteligíveis, por isso este resumo cobre apenas o que se pode identificar. Piazzi diz ter 67 anos e dar aula desde os 18, o que situa a palestra por volta de 2010. Ele se apresenta pela trajetória: ficção científica desde a infância, o primeiro computador (analógico) em 1961, livros de informática nos anos 1980, aulas de engenharia da computação e, por fim, o estudo do cérebro como leitor e tradutor de neurociência.</p><p>Retoma a distinção entre aluno e estudante (a frase que a Folha de Londrina pôs na primeira página) e afirma que assistir aula e estudar são atividades distintas, citando imagens do cérebro que mostram regiões diferentes ativas em cada caso. Lembra o PISA de 2003, em que o Brasil ficou entre os últimos de 41 países, e conta que o diretor de um instituto federal com curso de engenharia em Governador Valadares adotou suas ideias, com bons resultados. Para ele, o país só sai do fundo do poço se os alunos pararem de cometer três erros: comportar-se mal em aula (culpa, em parte, do ECA, que tirou a autoridade do professor), não ler e estudar para a prova.</p><p>Explica o cérebro em três partes (cerebelo, sistema límbico como memória provisória, córtex como memória permanente), o sono profundo e o sono REM, em que a memória provisória é limpa e parte dela é gravada no córtex, e a necessidade de pelo menos oito horas de sono para crianças. Daí a regra &quot;aula dada, aula estudada&quot;: estudar pouco, mas todo dia, no mesmo dia da aula. Ilustra com o caso de quem economiza dois anos e meio para estudar seis meses em tempo integral, que renderia menos que uma hora diária, e com o infarto que sofreu em 2001: o médico que o salvou fora seu aluno e estudava pouco, mas todo dia. Conta também que aprendeu português lendo Seleções e que, quando estudante, preparava colas sem usá-las, pois o próprio preparo era estudo.</p><p>Na parte sobre leitura, critica faculdades de Letras e professores de literatura que começam por Machado de Assis, cita Fahrenheit 451 e Asimov e repete as histórias do filho Adriano, que achou seu livro no Hobbit, e do irmão corintiano que virou poeta. Lê a carta de Paula, de Salvador, 21 anos, que sempre foi a melhor aluna e foi reprovada no vestibular por estudar para a prova. Fala do savant que decorou milhares de livros sem entendê-los (crianças &quot;obesas de informação e anoréxicas de conhecimento&quot;) e responde a perguntas sobre leituras escolares, sugerindo deixar os alunos escolherem seus livros. No fim, aborda a dependência de internet e um experimento seu em que professores acharam muito mais erros revisando no papel do que na tela, o que atribui à diferença entre luz refletida e emitida.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

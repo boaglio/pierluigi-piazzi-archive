@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Leitura e Educação no Brasil | Pierluigi Piazzi</h1>
 <p class="meta">Gostar de Ler · 52:54 · 2016-08-22 · <a href="https://www.youtube.com/watch?v=B0yS8aB5SXg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2016">2016</a><a class="tag" href="../en.html?tag=tv">TV</a><a class="tag" href="../en.html?tag=interview">Interview</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=reading">Reading</a><a class="tag" href="../en.html?tag=brazil-education">Brazilian education</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/B0yS8aB5SXg" title="Leitura e Educação no Brasil | Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>A TV PUC-SP interview in which Piazzi links reading for pleasure to growing intelligence and criticizes Brazilian education, advocating &#x27;lesson given, lesson studied today&#x27;.</b></p>
 <p>An interview on the science-and-history debate programme of TV PUC in São Paulo, linked to the History of Science department at PUC-SP. The host says he was Piazzi&#x27;s student at the Anglo prep course in the 1970s, went into physics because of him, and later worked with him at the Aleph publishing house. The programme appears to combine two segments recorded the same day: one on reading and intelligence, one on Brazilian education.</p><p>Piazzi starts from the premise that intelligence is learned: studies of adopted children would show that environment, not genetics, is what counts. He tells how a French magazine sued by astrologers showed that star signs make no difference, except that people born in winter had higher IQs, which he attributes to parents spending more time and stimulation at home. He says intelligence is proportional to the density of connections between neurons and that, in humans, learning changes the &#x27;hardware&#x27;. He recalls an educator in Brasília outraged by the title Aprendendo Inteligência.</p><p>For him the key factor is being a passionate reader who builds an &#x27;inner world&#x27;. He blames schools for imposing classics too early and breeding hatred of reading; he became a reader at nine through science fiction and mentions A Song of Ice and Fire. He claims that non-readers cannot picture the situation in a physics problem, that screens before age four impair forming mental images and, citing PISA, that the best students use less internet and read books not assigned by school. He says he learned English by reading a Foundation book by Asimov, and tells how he made pupils laugh by asking them to &#x27;adopt a worm&#x27;, a classmate who does not like reading. He suggests grading pupils by how many classmates they persuade to read their book.</p><p>In the second segment he says he spends more time on planes than at home visiting schools and that Brazilian education is catastrophic, with Brazil at the bottom of PISA (&#x27;thank goodness for Tunisia&#x27;). He attacks constructivism and Vygotsky and argues that everyone studies for the test rather than to learn, like the São Francisco law graduate who fails the bar exam. His recipe is &#x27;lesson given, lesson studied today&#x27;: class, study with pencil the same day, and a night&#x27;s sleep, during which REM sleep would consolidate the neural networks. He recalls his boarding school in Taubaté in 1956, with three hours of homework daily, and a doctor who credited him with his career. He cites Finland, where afternoons would be spent studying at school, defends homework and surprise quizzes the next day, criticizes tablets and digital whiteboards as &#x27;mental prostheses&#x27;, and describes an informal test in which teachers found 25 of 31 errors in a text on paper but 8 on screen.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

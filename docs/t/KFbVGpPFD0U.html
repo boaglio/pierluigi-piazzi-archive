@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Entrevista com Prof Pierluigi</h1>
 <p class="meta">Dando a Letra Concursos · 2:26:46 · 23/03/2015 · <a href="https://www.youtube.com/watch?v=KFbVGpPFD0U" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2015">2015</a><a class="tag" href="../index.html?tag=interview">Entrevista</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=exams">Provas e concursos</a><a class="tag" href="../index.html?tag=brazil-education">Educação no Brasil</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/KFbVGpPFD0U" title="Entrevista com Prof Pierluigi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Entrevista ao vivo de 2014 para concurseiros em que Piazzi condena o estudo para a prova e defende o ciclo diário aula, estudo e sono.</b></p>
 <p>Transmissão ao vivo feita em 2014, durante a Copa do Mundo, por Roberto, professor que prepara candidatos a concursos públicos e que diz já aplicar o método de Piazzi em suas aulas. É a segunda tentativa de concluir a entrevista, e a conversa é interrompida várias vezes por quedas de conexão. Além das perguntas do entrevistador, Piazzi responde a dúvidas enviadas por internautas.</p><p>Piazzi afirma que o problema dos concurseiros não é apenas uma escolaridade fraca, mas anos de condicionamento a estudar para a prova, guardando tudo na &quot;memória RAM&quot; e esquecendo em seguida. Para ele, aula serve para entender, não para aprender; quem estuda só para passar no concurso não passa, enquanto quem estuda para aprender passa como subproduto. Cita uma simulação de 1967 segundo a qual os aprovados no vestibular seriam os mesmos se só contasse o teste de QI, e conclui que, como inteligência se aprende, é nela que se deve investir. Conta que acertou no vestibular uma questão sobre &quot;quiróptero&quot; apenas raciocinando sobre a palavra.</p><p>Explica o ciclo circadiano: receber a informação, estudar com lápis e papel no mesmo dia e dormir para fixar, resumido em &quot;aula dada, aula estudada hoje&quot;. Recomenda revisões periódicas para evitar a &quot;canibalização das redes neurais&quot;, preparar &quot;colas&quot; como exercício de síntese, estudar sozinho (grupo de estudo, diz, não é estudo), ouvir só música instrumental e estudar no máximo quatro horas por dia, em blocos de meia hora alternando matérias. Na véspera da prova, aconselha descansar. Para quem tem dificuldade em matemática, sugere voltar ao &quot;andar&quot; em que parou, citando o Kumon. Diz que o cérebro não armazena dados, mas redes que os recriam, e que ele próprio só faz contas de cabeça em italiano.</p><p>Sobre a educação brasileira, afirma que o modelo europeu funcionava nos anos 1950, quando professores eram bem pagos e isentos de imposto de renda, e que o sistema se degradou com o construtivismo e, segundo ele, com uma doutrinação marxista baseada em Vygotsky, Piaget e Paulo Freire. Critica o ECA, a lei da palmada e o governo do PT, que acusa de caminhar para uma ditadura, e cita a queda do Brasil no PISA.</p><p>Respondendo a internautas, descarta ondas alfa e Ritalina como busca de &quot;milagres&quot;, recomenda natação e cochilos de no máximo 15 minutos, desaconselha remédios para dormir e sugere hipnose para insônia de fundo emocional. Diferencia decorar de memorizar com ganchos mnemônicos, como o telefone de socorro da BR-116, e diz que o latim, por ser uma língua flexiva, é uma ginástica mental. Conta como o filho Adriano, que odiava ler, encontrou seu livro em &quot;O Hobbit&quot; e acabou virando editor, e divulga o livro &quot;Inteligência em Concursos&quot;. Encerra com três pedidos: planejar a médio e longo prazo, seguir o ciclo diário de entender, aprender e fixar, e tornar-se um leitor por prazer.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

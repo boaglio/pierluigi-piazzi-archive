@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>PALESTRA PROFESSOR PIERLUIGI PIAZZI PARTE 05</h1>
 <p class="meta">Zeferino Garcia · 9:00 · 2012-12-13 · <a href="https://www.youtube.com/watch?v=fbDehcR0TzM" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2012">2012</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=brain">Brain</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/fbDehcR0TzM" title="PALESTRA PROFESSOR PIERLUIGI PIAZZI PARTE 05" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Part 5 of a lecture in which Piazzi uses metaphors (marble, beach sand, hard drive) to explain how the brain learns and why sleep matters.</b></p>
 <p>The fifth segment of a Piazzi lecture posted in parts. He opens by saying he plans to live to 96 and that humanity still uses little of the brain&#x27;s capacity, a network that &#x27;came without a manual&#x27; and is used the wrong way. Cramming right before a test, he says, writes into the &#x27;idiot&#x27; part of the brain, easy to write and easy to erase.</p><p>His central metaphor is that learning is writing in the brain, and each region is written differently. In the cerebellum it is like chiselling letter by letter into a marble slab: slow and painful, but never erased, like riding a bicycle. He recounts crossing Avenida Paulista with his 14-year-old son and translating the Latin inscription on the Colégio São Luís church because he learned Latin at school, and recites from memory Newton&#x27;s first law in its original Latin.</p><p>In the limbic system, learning is like writing on beach sand: easy, but every night the tide rises and wipes it clean for the next day. Sleepiness, he says, is a clogged brain, not a tired body. The cortex works like a hard drive that cannot read and record at the same time; recording happens during sleep, which alternates deep sleep and REM sleep, an intense brain activity people undervalue. The segment ends as he begins to describe what happens only during REM sleep.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

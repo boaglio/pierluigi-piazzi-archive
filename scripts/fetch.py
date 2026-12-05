@@ -15,7 +15,10 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-QUERIES = ["Pierluigi Piazzi", "Prof. Pier Piazzi", "Professor Pier palestra inteligência"]
+QUERIES = ["Pierluigi Piazzi", "Prof. Pier Piazzi", "Professor Pier palestra inteligência",
+           # MSX / computing era (he wrote MSX books and recorded MSX BASIC video lessons)
+           "Pierluigi Piazzi MSX", "Piazzi MSX Basic", "Curso de MSX Basic Piazzi",
+           "Piazzi Micro Sistemas", "Pierluigi Piazzi entrevista", "Pierluigi Piazzi Aleph"]
 RESULTS_PER_QUERY = 150
 FIELDS = "id,upload_date,duration,channel,title,view_count,like_count,description"
 

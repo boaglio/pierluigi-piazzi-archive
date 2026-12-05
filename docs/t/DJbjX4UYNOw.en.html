@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Pierluigi Piazzi: 2001, uma odisséia no espaço!</h1>
 <p class="meta">Alberto Dell&#x27;Isola · 1:37:05 · 2013-12-14 · <a href="https://www.youtube.com/watch?v=DJbjX4UYNOw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2013">2013</a><a class="tag" href="../en.html?tag=interview">Interview</a><a class="tag" href="../en.html?tag=sci-fi">Science fiction</a><a class="tag" href="../en.html?tag=intelligence">Intelligence</a><a class="tag" href="../en.html?tag=brain">Brain</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/DJbjX4UYNOw" title="Pierluigi Piazzi: 2001, uma odisséia no espaço!" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>2013 hangout with Alberto Dell&#x27;Isola in which Piazzi comments on &#x27;2001: A Space Odyssey&#x27; scene by scene, covering science fiction, HAL and artificial intelligence.</b></p>
 <p>Live hangout from December 2013 on Alberto Dell&#x27;Isola&#x27;s channel, in which he screens excerpts of &#x27;2001: A Space Odyssey&#x27; while talking with Piazzi, who shows slides. The recording has technical problems, dropped connections and echo.</p><p>Piazzi explains that the film grew out of &#x27;The Sentinel&#x27;, a six-page Arthur C. Clarke story about an artefact found on the Moon that triggers an alarm when discovered; Kubrick and Clarke wrote the screenplay together and the novel came from it. He mentions that his son&#x27;s publishing house, Aleph, reissued the novel with the story and other texts as appendices. On the australopithecines, he says Nietzsche&#x27;s &#x27;over-man&#x27; would be a new species, that the first tool is also a weapon and that the scene echoes Cain and Abel.</p><p>In the space sequences he discusses the rotating station and &#x27;inertial gravity&#x27; (centrifugal force, he says, does not exist), explains that astronauts float because they are in free fall, and points to the film&#x27;s hits, such as voice recognition and video calls, arguing that science fiction does not predict the future, it creates it. He regrets that the end of the Cold War ended the space race and speaks of technological stagnation: gadgets have only miniaturised what already existed. He floats his theory that the Moon, which exactly covers the Sun in an eclipse, could be the message left by ancient visitors, and discusses the Fermi paradox, the number of planets in the galaxy and the distances that make contact unlikely.</p><p>On HAL 9000, he says the computer is intellectually superior but emotionally childish, and links its revolt to the &#x27;Frankenstein complex&#x27;. He criticises the author of &#x27;The Emperor&#x27;s New Mind&#x27; for, in his view, refusing to admit a machine could outdo humans. He discusses Asimov&#x27;s laws of robotics and the Czech origin of the word robot, and defends keeping manual controls, citing the signalling error he says cost Felipe Massa a title. He describes the mind as a process: each night&#x27;s sleep would be a death followed by the waking of a new being who inherits the memories.</p><p>For the film&#x27;s ending he suggests the aliens let the astronaut live out his life at speed before turning him into the foetus of the &#x27;over-man&#x27;, and notes that in the novel he diverts nuclear missiles. In closing he says that the cram-school pupils who asked &#x27;will this be on the exam?&#x27; were the ones who failed, that the brain is a practically infinite store and that passing exams requires becoming smarter. He recalls taking a class of 150 physics students to the film&#x27;s premiere in 1969.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Nova Stella - Educação no Brasil -10ª Temporada - PGM 07</h1>
 <p class="meta">TVPUC · 28:04 · 08/04/2014 · <a href="https://www.youtube.com/watch?v=GMnhcoqgJlk" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2014">2014</a><a class="tag" href="../index.html?tag=tv">TV</a><a class="tag" href="../index.html?tag=interview">Entrevista</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=brain">Cérebro</a><a class="tag" href="../index.html?tag=brazil-education">Educação no Brasil</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/GMnhcoqgJlk" title="Nova Stella - Educação no Brasil -10ª Temporada - PGM 07" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Entrevista de 2014 ao Nova Stella, da TV PUC, em que Piazzi chama a educação brasileira de catastrófica e defende &#x27;aula dada, aula estudada hoje&#x27;.</b></p>
 <p>Entrevista ao programa Nova Stella, da TV PUC, gravada no Museu da Imagem e do Som de São Paulo. O apresentador, um físico e livreiro conhecido no Twitter pela campanha &quot;troque o BBB por um livro&quot;, conta que Piazzi foi seu professor de cursinho e o aconselhou a estudar física e vender livros.</p><p>Piazzi diz que nos últimos quatro anos visitou centenas de escolas, dando palestras e minicursos de neuroaprendizagem, e que a educação brasileira está catastrófica. Critica a autoavaliação do governo (Ideb) e cita o Pisa: o Brasil teria ficado em 38º de 39 países em 2003, à frente só da Tunísia, caído para 52º e 57º com a entrada de mais países, e só em 2012 teria passado a Tunísia. Ataca o construtivismo, que segundo ele faz as crianças aprenderem tudo menos ler, escrever e fazer contas, chama Vygotsky de imbecil e diz que as escolas construtivistas estão perdendo alunos.</p><p>O erro mais antigo, segundo ele, é que todos estudam para a prova, não para aprender. Dá o exemplo do bacharel do Largo São Francisco que se forma com notas altas e é reprovado na OAB, e de médicos que precisam de cursinho para a residência. Conta o caso de uma mãe que temia que a filha &quot;esquecesse tudo&quot; se a prova de reposição fosse no sábado. A solução seria &quot;aula dada, aula estudada hoje&quot;: estudar no mesmo dia e dormir bem, pois o sono REM fixaria as redes neurais. Diferencia aluno (coletivo e passivo) de estudante (solitário e ativo) e defende resgatar a lição de casa, como na Finlândia, onde as escolas têm aula de manhã e estudo à tarde. Lembra os dois anos em um colégio interno de padres em Taubaté, com três horas diárias de estudo em silêncio, e o médico que lhe agradeceu por ter entrado na residência sem cursinho.</p><p>Diz que as pedagogas dos gabinetes fogem dele, elogia a volta da lição de casa nas escolas municipais de São Paulo, desde que sobre o assunto da aula, e propõe provas-surpresa. Defende mais leitura e menos tecnologia como &quot;prótese mental&quot;. Afirma que ler em tela que emite luz (RGB) rende muito menos que no papel (CMYK) e relata um teste informal no cursinho: professores achavam em média 25 de 30 erros num texto impresso e 8 na tela.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

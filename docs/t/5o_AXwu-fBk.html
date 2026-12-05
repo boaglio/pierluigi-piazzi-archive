@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Entrevista Prof. Pierluigi Piazzi sobre Leitura e Educação no Brasil</h1>
 <p class="meta">Douglas Ribeiro de Brito · 52:49 · 16/08/2015 · <a href="https://www.youtube.com/watch?v=5o_AXwu-fBk" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2015">2015</a><a class="tag" href="../index.html?tag=tv">TV</a><a class="tag" href="../index.html?tag=interview">Entrevista</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a><a class="tag" href="../index.html?tag=brazil-education">Educação no Brasil</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/5o_AXwu-fBk" title="Entrevista Prof. Pierluigi Piazzi sobre Leitura e Educação no Brasil" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Debate no programa Nova Stella, da TV PUC-SP, em que Piazzi liga a leitura por prazer ao aumento da inteligência e critica a educação brasileira.</b></p>
 <p>Programa Nova Stella, da TV PUC de São Paulo, ligado à área de história da ciência da PUC e gravado no Museu da Imagem e do Som. O apresentador foi aluno de Piazzi no cursinho Anglo nos anos 1970, conta que escolheu a física por influência dele e lembra o conselho que recebeu: fazer física e vender livros para sobreviver, o que de fato fez anos depois como livreiro, enquanto Piazzi editava pela Aleph. O tema é leitura e inteligência.</p><p>Piazzi parte da premissa de que inteligência se aprende. Cita um processo de astrólogos contra a revista francesa La Recherche: na defesa, a revista mostrou que os nascidos no inverno tinham QI um pouco maior, o que ele atribui ao tempo maior que os pais passavam em casa com o bebê. Diz que a inteligência é proporcional à densidade de ligações entre os neurônios e que aprender muda o &quot;hardware&quot; do cérebro. Leitor, para ele, é quem lê com paixão e cria um mundo interior; quem não lê não consegue transformar um enunciado de física em imagem, e telas antes dos quatro anos prejudicariam essa capacidade. Critica a escola por impor clássicos como Dom Casmurro a crianças, conta que virou leitor aos nove anos com Arthur C. Clarke e que aprendeu a ler em inglês com um livro da série Fundação, de Asimov. Cita o PISA: os melhores alunos passam menos tempo na internet e leem livros não indicados pela escola. Relata uma palestra em que pediu aos alunos que gostam de ler que &quot;adotassem&quot; um colega e escolas que dão nota a quem convence colegas a ler.</p><p>Numa segunda parte, diz que visita centenas de escolas e que a educação brasileira está catastrófica: a reforma manteve as falhas do sistema antigo e eliminou o que era bom. Lembra a posição do Brasil no PISA (38º de 39 em 2003, à frente só da Tunísia, 52º em 2006, 57º em 2009) e ataca o construtivismo e Vygotsky, defendendo que professor é instrutor, e não educador. O erro central, diz, é estudar para a prova, como o bacharel do Largo São Francisco reprovado na OAB. A solução é &quot;aula dada, aula estudada hoje&quot;, com fixação durante o sono REM, a distinção entre aluno e estudante e a lição de casa, como na Finlândia e no internato de Taubaté onde estudou em 1956. Propõe provas surpresa, pede tecnologia como complemento e não prótese mental, e afirma que se absorve menos lendo em telas que emitem luz, citando um teste informal com professores: no papel acharam em média 25 de 30 erros, na tela, 8.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

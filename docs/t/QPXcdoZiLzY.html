@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Prof. PIERLUIGI PIAZZI - A FICÇÃO CIENTÍFICA INSPIRA O FUTURO [Parte 1]</h1>
 <p class="meta">Cortes &quot;Gnósticos&quot; · 11:25 · 06/06/2024 · <a href="https://www.youtube.com/watch?v=QPXcdoZiLzY" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2024">2024</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=sci-fi">Ficção científica</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/QPXcdoZiLzY" title="Prof. PIERLUIGI PIAZZI - A FICÇÃO CIENTÍFICA INSPIRA O FUTURO [Parte 1]" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Trecho de palestra em que Piazzi defende que a ficção científica não prevê, mas gera o futuro, e comenta física espacial e o filme 2001.</b></p>
 <p>Trecho de uma palestra sobre ficção científica, aparentemente ligada a uma sessão de &quot;2001: Uma Odisseia no Espaço&quot;, com a presença do editor de Piazzi na plateia.</p><p>Piazzi abre com sua tese: a ficção científica não prevê o futuro, ela o gera. Explica que não sentimos o peso, e sim a força que se opõe a ele, que não existe &quot;gravidade zero&quot; mas imponderabilidade, e que longas estadas em órbita causam descalcificação e problemas de equilíbrio, como no caso de um cosmonauta russo. Por isso estações espaciais giram, criando uma força centrípeta, e conta que tentou, sem sucesso, corrigir o termo &quot;centrifugação&quot; num manual da Brastemp. Fala dos cerca de 200 bilhões de estrelas de Andrômeda, número parecido com o de neurônios, e das distâncias que respondem ao paradoxo de Fermi: a nave mais rápida levaria uns 50 mil anos até Alfa Centauro.</p><p>Como exemplos de ficção que gerou o futuro, cita o celular StarTAC da Motorola, inspirado no comunicador de Star Trek, e o exoesqueleto de Miguel Nicolelis, que lhe disse ter se inspirado em &quot;Waldo&quot;, de Robert Heinlein; ele próprio virou físico por causa de Arthur C. Clarke. Conta que o livro &quot;2001&quot; foi escrito depois do filme, a partir do conto &quot;A Sentinela&quot;, e anuncia que seu editor vai relançá-lo. Termina propondo que a coincidência de a Lua parecer do mesmo tamanho que o Sol, 400 vezes menor e 400 vezes mais próxima, poderia ser uma mensagem deixada por alienígenas, deixando a questão em aberto.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

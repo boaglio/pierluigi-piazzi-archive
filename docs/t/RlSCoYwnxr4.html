@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Aprendendo Inteligência - Prof Pierluigi Piazzi (Sinpro-SP 2008)</h1>
 <p class="meta">Me Confunda · 1:32:06 · 06/02/2017 · <a href="https://www.youtube.com/watch?v=RlSCoYwnxr4" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2017">2017</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a><a class="tag" href="../index.html?tag=teachers">Professores</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/RlSCoYwnxr4" title="Aprendendo Inteligência - Prof Pierluigi Piazzi (Sinpro-SP 2008)" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra de 2008 no Sinpro-SP em que Piazzi aponta três problemas da escola brasileira e defende &#x27;aula dada, aula estudada hoje&#x27; e ler por prazer.</b></p>
 <p>Convidado pelo Sinpro-SP no Dia do Professor, Piazzi, então com 65 anos e dizendo ter tido mais de 100 mil alunos de cursinho, lança na ocasião o segundo livro da série, dedicado aos pais. Compara o cursinho a uma UTI para vítimas de erros educacionais e, usando a teoria dos sistemas, diz que não é preciso trocar professores, alunos ou famílias, mas as regras do jogo. Lembra que programa computadores desde 1967 e apresenta um programa de informática na Rádio Eldorado.</p><p>Afirma que inteligência se aprende, citando a pesquisa da revista La Recherche sobre os nascidos no inverno francês, e propõe a &#x27;escada da inteligência&#x27;, de degraus baixos. Cita QIs médios de ingleses, americanos e japoneses e o PISA de 2003, em que o Brasil, segundo ele, ficou entre os últimos, à frente apenas da Tunísia, e observa que Buenos Aires teria mais livrarias que o Brasil inteiro.</p><p>Aponta três problemas. O primeiro é a indisciplina e a perda de autoridade do professor: conta episódios de alunas conversando em aula, defende que se volte a ficar de pé quando o professor entra, dá aula de avental, pede isenção de imposto de renda e fé pública para professores. O segundo é estudar para a prova: cola deve ser punida com zero, e estudar na véspera é uma farsa. O terceiro é o analfabetismo funcional, ilustrado pela reza em hebraico que leu no casamento sem entender nada. Culpa a TV sempre ligada e mostra um controle que desliga televisores.</p><p>Explica então sua metáfora do cérebro: no cerebelo escreve-se na pedra (andar de bicicleta, o latim que aprendeu aos 14 anos), no sistema límbico, o &#x27;idiota&#x27;, escreve-se na areia, e o córtex, o &#x27;gênio&#x27;, equivalente a 15 mil computadores, guarda placas de concreto moldadas durante o sono REM, como a RAM e o HD. Faz a plateia tentar um exercício de mãos para mostrar que entender não é aprender. A emoção grava, por isso o professor deve ser sedutor, e ele critica a novela Malhação por glorificar o mau aluno.</p><p>Conta como os quatro engenheiros fundadores do Anglo descobriram por tentativa e erro o lema &#x27;aula dada, aula estudada hoje&#x27;. Toda aula deve vir com tarefa feita no mesmo dia; a Finlândia, que visitou, faria isso com alunos estudando sozinhos à tarde. Critica modismos pedagógicos, de Montessori ao construtivismo.</p><p>Chama a TV de talidomida do século XXI, conta ter sido preso após criticar usinas nucleares ao vivo na TV Cultura, ironiza Walter Mercado e o Big Brother, e diz que MSN, fones de ouvido e computador no quarto reduzem o QI e geram falsos diagnósticos de TDA. Pede que professores de literatura virem professores de leitura: conta que virou leitor aos 9 anos com Arthur C. Clarke e que o filho Adriano, após várias tentativas, achou &#x27;O Hobbit&#x27; e hoje dirige uma editora. Recomenda dar um leque de livros, nota por convencer colegas a ler, e resume tudo numa palavra: leia.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

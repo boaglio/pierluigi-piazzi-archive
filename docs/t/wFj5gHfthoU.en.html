@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>A bronca do prof° Pierluiggi Piazzi: Professor, não jogue sua aula na lata do lixo</h1>
 <p class="meta">qualéabronca · 5:18 · 2011-07-26 · <a href="https://www.youtube.com/watch?v=wFj5gHfthoU" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2011">2011</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=teachers">Teachers</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/wFj5gHfthoU" title="A bronca do prof° Pierluiggi Piazzi: Professor, não jogue sua aula na lata do lixo" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Talk excerpt in which Piazzi urges teachers never to give a lesson without same-day homework, because learning happens while doing the task.</b></p>
 <p>An excerpt from a talk to teachers. Piazzi says students with morning classes should study in the afternoon, those with afternoon classes should do homework that night, and evening students should do as he did when he studied physics at night at USP while working by day, still studying before bed. He asks teachers never to give a lesson without a task for the same day, or the lesson goes &quot;in the bin&quot;.</p><p>He tells how, on a trip to Sapezal (Mato Grosso), he had to write five lessons on gravitation for a school system in a hurry and started with the tasks, then worked out the lessons that would prepare students for them. He concludes that the lesson prepares for the task, not the other way round: a child who understands everything in class but cannot do the homework has only understood, not learned. He illustrates this with an exercise in which the audience holds their nose and ear with crossed hands; the video ends mid-demonstration.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

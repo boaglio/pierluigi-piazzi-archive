@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>CQC: Pierluigi Piazzi compara MSN com maconha</h1>
 <p class="meta">dfraga · 0:34 · 2008-11-18 · <a href="https://www.youtube.com/watch?v=JXvrDei0VNY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2008">2008</a><a class="tag" href="../en.html?tag=tv">TV</a><a class="tag" href="../en.html?tag=intelligence">Intelligence</a><a class="tag" href="../en.html?tag=screens">Screens &amp; internet</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/JXvrDei0VNY" title="CQC: Pierluigi Piazzi compara MSN com maconha" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>A 2008 clip from the TV show CQC in which Piazzi claims staying up late on MSN lowers IQ twice as much as smoking marijuana.</b></p>
 <p>A clip of about half a minute shown on the Brazilian TV show CQC in 2008. Piazzi describes teenagers who stay on MSN Messenger until three in the morning, chatting with ten people about ten subjects at once, and, pointing to a chart, claims that studies show MSN users suffer a drop in IQ twice as large as that caused by smoking marijuana.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

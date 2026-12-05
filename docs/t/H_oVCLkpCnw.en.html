@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Workshop Formare 2012 [Alstom]: palestra &quot;Estimulando Inteligência&quot;, com o prof. Pier</h1>
 <p class="meta">Fundação Iochpe · 8:05 · 2012-05-10 · <a href="https://www.youtube.com/watch?v=H_oVCLkpCnw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2012">2012</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=computing">Computing</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=brain">Brain</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/H_oVCLkpCnw" title="Workshop Formare 2012 [Alstom]: palestra &quot;Estimulando Inteligência&quot;, com o prof. Pier" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Excerpt of the &#x27;Estimulando Inteligência&#x27; talk (Formare 2012) in which Piazzi compares brain and computer to explain why sleep records study.</b></p>
 <p>An excerpt from the talk &#x27;Estimulando Inteligência&#x27; given by Piazzi at the Iochpe Foundation&#x27;s 2012 Formare Workshop, to participants in the programme (he mentions that the next regional meeting would be in Três Corações). The video starts mid-way through his explanation of the brain.</p><p>Piazzi says the cerebellum permanently learns balance and rhythm skills such as riding a bicycle, and that the cortex also stores things permanently, but everything first passes through the limbic system, the &#x27;entrance hall&#x27;, where information gets in and out easily. Using the example of the spider, which is not an insect because it has eight legs, he says that what was heard in class is only copied to the cortex during sleep if it is actively worked on with pencil and paper that same day.</p><p>He likens the limbic system to a computer&#x27;s RAM and the cortex to its hard drive, which saves by copying. He criticizes studying for tests and the mother who tells her child to study because there is a test tomorrow. He cites a study claiming it would take about four centuries of intense study to exhaust the cortex&#x27;s capacity, so everyone dies with most of their potential unused. He ends by explaining that neural networks are only rewired during sleep, like changing a car tyre, which requires the car to stop.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

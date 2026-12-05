@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>A LEITURA AUMENTA SEU QI !PALESTRA FANTÁSTICA DE PIERLUIGI PIAZZI. CONFIRAM!</h1>
 <p class="meta">Canal Acontece de tudo · 8:10 · 20/12/2020 · <a href="https://www.youtube.com/watch?v=d1L8dCONAkY" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2020">2020</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=sci-fi">Ficção científica</a><a class="tag" href="../index.html?tag=intelligence">Inteligência</a><a class="tag" href="../index.html?tag=reading">Leitura</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/d1L8dCONAkY" title="A LEITURA AUMENTA SEU QI !PALESTRA FANTÁSTICA DE PIERLUIGI PIAZZI. CONFIRAM!" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Trecho de palestra em que Piazzi defende que ler por prazer sobe a escada da inteligência e conta como seu filho descobriu o prazer de ler.</b></p>
 <p>Neste trecho de palestra, perguntado sobre algo fascinante que também aumente a inteligência, Piazzi responde: livros. Só se sai bem na vida quem lê muito, e só lê muito quem lê por prazer. Ele pede que professores de literatura virem &quot;professores de leitura&quot;, pois a escola cria ódio pela leitura (o exemplo de dar Iracema a uma criança de 12 anos); quem começa com Harry Potter chega a Machado de Assis, o contrário não.</p><p>Conta que aos 9 anos, na Itália, o jornaleiro lhe ofereceu o número 1 da coleção de ficção científica Urania, de Arthur Clarke, e ele nunca mais parou. Relata que o filho Adriano, aos 15 anos, dizia odiar ler; Piazzi o orientou a começar livros e largá-los se fossem chatos até achar &quot;o seu livro&quot;. Na oitava tentativa veio O Hobbit, depois O Senhor dos Anéis, As Brumas de Avalon e Sherlock Holmes; hoje o filho lê em cinco línguas e dirige uma editora. Encerra com o caso de um corintiano que, graças a um livro sobre o Corinthians, passou a ler de tudo e publicou poesias.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Aprendendo Inteligência - Pierluigi Piazzi</h1>
 <p class="meta">Restaurando Cultura · 1:32:24 · 30/09/2026 · <a href="https://www.youtube.com/watch?v=O6C__HM6WBg" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2026">2026</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a><a class="tag" href="../index.html?tag=teachers">Professores</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/O6C__HM6WBg" title="Aprendendo Inteligência - Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra a professores no Dia do Professor de 2008 em que Piazzi aponta três problemas da escola brasileira e propõe mudar as regras do jogo.</b></p>
 <p>Gravação integral de uma palestra para professores no Dia do Professor, ao que tudo indica a do Sinpro-SP em 2008, em que Piazzi, então com 65 anos, lança o segundo livro, dedicado aos pais. Ele lembra ter sido &#x27;homenageado&#x27; pela Ana Maria Braga no meio de uma aula, resume sua carreira e diz trabalhar no cursinho como um médico numa UTI de vítimas de erros médicos. Como ensinava teoria dos sistemas na PUC, defende que não é preciso trocar professores, alunos ou famílias, mas as regras do jogo. Afirma adorar o computador, que programa desde 1967.</p><p>Defende que inteligência, talento e vocação são aprendidos, citando o estudo da revista La Recherche sobre astrologia, em que franceses nascidos no inverno teriam QI maior por receber mais atenção dos pais. Apresenta a escada da inteligência, de degraus baixos, cita Arthur C. Clarke e compara QIs médios de vários países, os resultados do PISA e o fato de Buenos Aires ter mais livrarias que o Brasil inteiro.</p><p>Aponta três problemas. O primeiro é a indisciplina: alunos que conversam na aula, mães que ameaçam professoras e a perda de autoridade do professor, que, para ele, deveria voltar a ter prestígio, fé pública e isenção de impostos. O segundo, o mais grave, é estudar para tirar nota: cola, que ele trata como roubo, e estudo em cima da hora. O terceiro é o analfabetismo funcional, ilustrado pela reza que leu em hebraico no próprio casamento sem entender. Culpa ainda a TV ligada o tempo todo e mostra seu controle remoto que desliga qualquer televisor.</p><p>Com metáforas de pedra (cerebelo), areia (sistema límbico, &#x27;o idiota&#x27;) e concreto (córtex, &#x27;o gênio&#x27;, equivalente a 15 mil computadores), explica que o que se estuda em cima da hora fica no rascunho e se perde, enquanto o sono REM grava no córtex o que foi trabalhado. Conta como os fundadores do Anglo descobriram por tentativa e erro o lema &#x27;aula dada, aula estudada&#x27;, ao qual ele acrescentou &#x27;hoje&#x27;, e diz que a Finlândia faz o mesmo em escolas de período integral com aula só de manhã.</p><p>Ataca a TV como &#x27;talidomida do século XX&#x27;, lembra que foi preso após criticar centrais nucleares num programa ao vivo da TV Cultura, ironiza Walter Mercado e o Big Brother, e diz que o MSN rebaixa o QI e gera falsos diagnósticos de TDA. Por fim, defende transformar professores de literatura em professores de leitura: conta como descobriu a ficção científica aos 9 anos e como o filho Adriano, que odiava ler, achou &#x27;O Hobbit&#x27; e virou diretor de editora. Recomenda disciplina como organização, estudo diário e liberdade de escolha na leitura, e encerra: &#x27;leia, nem que seja Júlia, Bianca, Sabrina&#x27;.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

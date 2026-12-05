@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Super entrevista do Professor Pierluigi Piazzi Neuroaprendizagem</h1>
 <p class="meta">Mino Tauro · 9:05 · 08/03/2025 · <a href="https://www.youtube.com/watch?v=T8tZAqUvAF8" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2025">2025</a><a class="tag" href="../index.html?tag=interview">Entrevista</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/T8tZAqUvAF8" title="Super entrevista do Professor Pierluigi Piazzi Neuroaprendizagem" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Entrevista curta num encontro de educadores Supera em que Piazzi explica como o cérebro aprende e critica provas marcadas e redes sociais.</b></p>
 <p>Gravada após uma palestra de Piazzi no primeiro encontro nacional de educadores Supera, esta entrevista curta começa com a pergunta sobre a contribuição da neurociência para a educação. Piazzi diz que agora se discute o cérebro, suporte físico da mente, e que um sistema educacional que ignora suas peculiaridades tenta instalar um software num hardware incompatível, razão pela qual o sistema brasileiro seria um dos piores do mundo.</p><p>Ele descreve duas características do cérebro: aprende pouco e todo dia, e cada aprendizado provoca mudanças físicas nos circuitos, limitadas por um mecanismo que preserva a integridade do eu; quando esse mecanismo falha, cita o caso do idiot savant. O ciclo correto, em 24 horas, é obter a informação na aula, transformá-la em conhecimento com tarefas e exercícios e fixá-la durante o sono. No Brasil, segundo ele, o aluno estuda na véspera, tira a nota e esquece, o que faz da escola uma grande farsa. Propõe provas surpresa ou provas diárias e foco nas atividades pós-aula, lembrando que matemática se aprende &#x27;com a munheca&#x27;, e que quem faz ensino médio, cursinho e aulas extras não tem tempo de estudar.</p><p>Sobre tecnologia, afirma que escrever à mão fixa e digitar não, e que se lê melhor em papel do que em tela, citando uma experiência da Folha de S.Paulo com assinantes em papel e em tablet. Diz que o uso compulsivo de redes sociais cria dependência e reduz a inteligência, como qualquer droga. Seu recado aos pais é parar de querer que o filho seja bom aluno e fazê-lo um bom estudante, pois a boa nota é consequência.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

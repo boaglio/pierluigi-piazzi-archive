@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Palestra Pierluigi Piazzi Sinpro 2008</h1>
 <p class="meta">Jeferson Colombero · 9:49 · 22/03/2009 · <a href="https://www.youtube.com/watch?v=M1GLt52nHEM" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2009">2009</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=computing">Informática</a><a class="tag" href="../index.html?tag=intelligence">Inteligência</a><a class="tag" href="../index.html?tag=teachers">Professores</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/M1GLt52nHEM" title="Palestra Pierluigi Piazzi Sinpro 2008" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Trechos da palestra de 2008 no Sinpro-SP sobre escada da inteligência, autoridade do professor, TV sempre ligada e &#x27;inclusão cultural&#x27;.</b></p>
 <p>Montagem de trechos da palestra de Piazzi no Sinpro-SP em 2008, sobre educação e novas tecnologias. O apresentador lembra que ele nasceu em Bolonha. Piazzi resume sua experiência, do pré à pós-graduação na PUC, e diz que seus 6.400 alunos de cursinho são &#x27;provas vivas&#x27; de que o sistema educacional tem problemas.</p><p>Cita um estudo francês segundo o qual nascidos no inverno seriam mais inteligentes porque os pais ficam mais em casa com o bebê, para defender que nascemos folhas em branco e que ninguém nasce matemático. Descreve a escada da inteligência, de degraus diários baixos, e cita Arthur C. Clarke: todo professor que pode ser substituído por um computador deve ser.</p><p>Defende restabelecer a autoridade e o prestígio do professor, lembrando quando alunos ficavam de pé, e ataca o hábito da TV sempre ligada, que ensina a ignorar quem fala. Usa a metáfora de escrever na areia e no concreto, e a da memória RAM e do HD, para explicar que o aprendizado só se fixa com o sono.</p><p>Critica a escrita da internet, conta que, ao descobrir a ficção científica, não conseguia parar de ler (uma das três grandes descobertas de sua vida, com sexo e leite condensado) e diz que a &#x27;inclusão digital&#x27; virou lan house; o que falta é inclusão cultural. Fecha alertando contra o paternalismo de distribuir diplomas.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

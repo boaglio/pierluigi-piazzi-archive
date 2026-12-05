@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Entrevista com Prof Pierluigi</h1>
 <p class="meta">Dando a Letra Concursos · 2:26:46 · 2015-03-23 · <a href="https://www.youtube.com/watch?v=KFbVGpPFD0U" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2015">2015</a><a class="tag" href="../en.html?tag=interview">Interview</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=exams">Exams</a><a class="tag" href="../en.html?tag=brazil-education">Brazilian education</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/KFbVGpPFD0U" title="Entrevista com Prof Pierluigi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>A 2014 live interview for civil-service exam candidates in which Piazzi condemns studying for tests and defends the daily class, study and sleep cycle.</b></p>
 <p>A live stream recorded in 2014, during the World Cup, by Roberto, a teacher who prepares candidates for Brazilian civil-service exams and says he already applies Piazzi&#x27;s method in his classes. It is the second attempt to finish the interview, and the conversation is interrupted several times by dropped connections. Besides the host&#x27;s questions, Piazzi answers questions sent in by viewers.</p><p>Piazzi argues that the problem of exam candidates is not just poor schooling but years of being conditioned to study for tests, keeping everything in &quot;RAM&quot; and forgetting it right away. In his view, classes are for understanding, not for learning; whoever studies only to pass the exam will not pass, while whoever studies to learn passes as a by-product. He cites a 1967 simulation suggesting that the same people would pass the university entrance exam if only an IQ test counted, and concludes that, since intelligence can be learned, that is what one should invest in. He recalls getting an entrance-exam question about &quot;chiroptera&quot; right just by reasoning about the word.</p><p>He explains the circadian cycle: take in the information, study with pencil and paper on the same day, and sleep to consolidate it, summed up as &quot;class given, class studied today&quot;. He recommends periodic reviews to avoid the &quot;cannibalization of neural networks&quot;, writing &quot;cheat sheets&quot; as a synthesis exercise, studying alone (a study group, he says, is not study), listening only to instrumental music, and studying at most four hours a day in half-hour blocks that alternate subjects. On the eve of an exam, he advises resting. For those who struggle with math, he suggests going back to the &quot;floor&quot; where they stopped, citing Kumon. He says the brain does not store data but networks that recreate them, and that he himself can only do mental arithmetic in Italian.</p><p>On Brazilian education, he claims the European model worked in the 1950s, when teachers were well paid and exempt from income tax, and that the system decayed with constructivism and, in his view, with a Marxist indoctrination based on Vygotsky, Piaget and Paulo Freire. He criticizes the Child and Adolescent Statute, the anti-spanking law and the PT government, which he accuses of heading toward a dictatorship, and cites Brazil&#x27;s fall in PISA.</p><p>Answering viewers, he dismisses alpha waves and Ritalin as searches for &quot;miracles&quot;, recommends swimming and naps of no more than 15 minutes, advises against sleeping pills and suggests hypnosis for insomnia of emotional origin. He distinguishes rote learning from memorization using mnemonic hooks, such as the BR-116 highway&#x27;s emergency phone number, and says Latin, as an inflected language, is mental gymnastics. He tells how his son Adriano, who hated reading, found his book in &quot;The Hobbit&quot; and eventually became a publisher, and promotes his book &quot;Inteligência em Concursos&quot;. He closes with three requests: plan for the medium and long term, follow the daily cycle of understanding, learning and consolidating, and become a reader for pleasure.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

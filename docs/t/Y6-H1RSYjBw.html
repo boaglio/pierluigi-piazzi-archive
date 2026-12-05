@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Ensinando Inteligência - Professor Pierluigi Piazzi</h1>
 <p class="meta">Igor Ferreira · 1:54:50 · 29/08/2015 · <a href="https://www.youtube.com/watch?v=Y6-H1RSYjBw" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2015">2015</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=parenting">Pais e filhos</a><a class="tag" href="../index.html?tag=brazil-education">Educação no Brasil</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Y6-H1RSYjBw" title="Ensinando Inteligência - Professor Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra &#x27;Ensinando Inteligência&#x27; num seminário do magistério municipal, em que Piazzi, aos 71 anos, defende que inteligência se aprende e ataca construtivismo, Ritalina e smartphones.</b></p>
 <p>Palestra de abertura do 5º Seminário do Magistério Municipal de uma cidade não identificada, com o tema &#x27;Ensinando Inteligência&#x27;. Piazzi, com 71 anos e dizendo estar com pneumonia, apresenta-se como professor e não palestrante. Lembra a escola brasileira de 1954, quando a professora normalista ganhava como juiz, e compara o computador, um idiota rápido, ao cérebro, um gênio lento equivalente a 15 mil computadores, que a tecnologia mal usada estaria atrofiando.</p><p>A partir da ideia de que o ser humano pensa porque fala, aponta &#x27;armadilhas da língua&#x27;, como confundir inflação com alta de preços, educar com instruir e, sobretudo, assistir aula com estudar. O Brasil teria milhões de bons alunos e poucos estudantes. Estudar seria individual, ativo e escrito à mão, como quem prepara uma cola. Com a tomografia PET, explica a divisão de funções no cérebro, recomenda música sem letra e condena TV e celular durante o estudo. Mostra como gravou um telefone associando números a imagens, diz que ler em tela rende menos de 30% do papel e explica isso pela fisiologia de cones e bastonetes, criticando a troca de cadernos por tablets.</p><p>Insiste que inteligência, talento e vocação são aprendidos e que se sobe um degrau por dia. Diz que a média de QI brasileira seria 87 e atribui isso à pedagogia de Vygotsky, Piaget e Paulo Freire e à falta de saneamento no primeiro ano de vida. Cita uma pesquisa francesa sobre astrologia em que nascidos no inverno teriam QI maior por receber mais atenção, critica Galinha Pintadinha e Teletubbies e comenta o Pisa: a Finlândia teria vencido sem construtivismo, enquanto a Argentina despencou ao adotá-lo. Descreve a Finlândia, com escola integral em que a tarde é dedicada à lição, e lembra que viveu o mesmo regime no seminário de Taubaté em 1956.</p><p>Critica o Estatuto da Criança e do Adolescente e a família que se alia ao aluno contra a escola. Afirma que o TDAH seria quase inexistente e que crianças sem rotina são dopadas com Ritalina, citando a França como exemplo de horários rígidos. Compara o smartphone à talidomida, relata casos de abstinência de celular e aconselha pais a dar aos filhos celulares só para ligações. Defende que quem ensina não deve dar nota e que a escola deve formar autodidatas.</p><p>Sobre leitura, conta que descobriu a ficção científica aos nove anos, em Bolonha, com Arthur C. Clarke, que tem milhares de livros, relata uma conversa com Miguel Nicolelis sobre exoesqueletos e conta como fez seu filho virar leitor com O Hobbit. Encerra com o exemplo do bacharel reprovado na OAB, o modelo cerebelo, sistema límbico e córtex, o papel do sono REM e a regra &#x27;aula dada, aula estudada hoje&#x27;.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

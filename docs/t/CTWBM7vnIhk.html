@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>IASP 2013 Pierluigi Piazzi Estimulando Inteligência</h1>
 <p class="meta">Java Completo · 1:25:58 · 12/01/2014 · <a href="https://www.youtube.com/watch?v=CTWBM7vnIhk" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2014">2014</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=computing">Informática</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/CTWBM7vnIhk" title="IASP 2013 Pierluigi Piazzi Estimulando Inteligência" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra de 2013 para pais no IASP em que Piazzi distingue aluno de estudante, alerta contra o excesso de telas e defende a leitura.</b></p>
 <p>Palestra noturna para pais no IASP, em 2013, depois de Piazzi ter falado aos alunos durante o dia. Ele abre dizendo que não gosta de ser chamado de educador, porque educação vem de casa, e se apresenta com 70 anos e meio século de magistério, com cerca de 100 mil alunos no cursinho Anglo. Compara o computador, &quot;idiota rápido&quot;, ao cérebro, &quot;gênio lento&quot; equivalente a 15 mil computadores, e alerta que a tecnologia, como o GPS, está tirando funções do cérebro. Esse computador é programado pela linguagem: quem fala errado, confundindo falsos sinônimos, pensa errado.</p><p>O exemplo central é a distinção entre aluno, que assiste aula de modo coletivo e passivo, e estudante, que estuda sozinho e ativamente, escrevendo à mão. &quot;Grupo de estudo&quot; seria uma contradição, ler não é estudar e digitar grava no HD do computador, não no próprio. Conta o caso de um amigo que &quot;estudava&quot; 14 horas por dia só lendo. Sustenta que a aula serve para entender e o estudo em casa para aprender, e que o erro pedagógico é aumentar o número de aulas em vez das horas de estudo.</p><p>Com a curva do QI, os dados do Japão e uma pesquisa francesa sobre signos, argumenta que inteligência se aprende. Cita o PISA, em que o Brasil só superou a Tunísia em 2003, e descreve a Finlândia, onde as escolas ficam cheias de alunos pela manhã e de estudantes à tarde. Usa a história da goiabada repartida para defender mudar as regras, não os jogadores.</p><p>Apresenta então três equívocos. O grave é conversar na aula, hábito que atribui à TV sempre ligada; o conselho é tratá-la como eletrodoméstico. Cita o psiquiatra Glenn Wilson sobre internet compulsiva e QI, experimentos de abstinência e um serviço de desintoxicação no Hospital das Clínicas, e recomenda deixar o computador na sala. O muito grave é não ler por prazer: conta como &quot;As Areias de Marte&quot;, de Arthur C. Clarke, o fez leitor aos nove anos, e como o filho Adriano, que odiava ler, achou &quot;O Hobbit&quot; na oitava tentativa e virou editor. Lembra a conversa com Miguel Nicolelis, inspirado pela ficção científica. O gravíssimo é estudar para a prova, que enche o sistema límbico e é esquecido após uma noite. A receita é assistir à aula com atenção, estudá-la no mesmo dia e dormir bem: &quot;aula dada, aula estudada hoje&quot;. Admite sonecas de até 15 minutos.</p><p>Conta que, após um infarto em 2001, o médico que o reanimou agradeceu-lhe por essas palavras, que o levaram à medicina na USP. Fala do mercado de trabalho, que segundo ele busca inteligência e não diploma, lê o e-mail de Paula, de Salvador, boa aluna e má estudante, e conclui com a máscara de oxigênio do avião: para que o filho vire estudante e leitor, os pais devem dar o exemplo.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

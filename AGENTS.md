@@ -19,8 +19,9 @@ Each page has: his photo (hotlinked from pt.wikipedia, credited), links to his
 [books on Amazon](https://www.amazon.com.br/stores/author/B07GNB1JKK/allbooks), a PT/EN switch,
 then two tables, **long videos (≥ 20 min) first, then short videos (< 20 min)**, each sorted
 oldest → newest by YouTube publish date. Columns: #, thumbnail, title (+ channel · duration),
-date, views / likes, brief summary, summary (~500 words max, collapsed in `<details>`), and a link
-to the video's transcript page (on the Pages site, also from the READMEs). Transcript timestamps
+date, views / likes, brief summary, summary (~500 words max: collapsed in `<details>` on the Pages
+site; in the READMEs a link to the video page, because GitHub won't render a README over 512 KB),
+and a link to the video's transcript page (on the Pages site, also from the READMEs). Transcript timestamps
 link to the video at that second. Every video link opens in a new tab (`target="_blank"`; GitHub's README
 renderer ignores this, the Pages site honours it).
 
@@ -89,8 +90,24 @@ Written by an agent (no API script). For each video needing one, read the **whol
 
 Re-uploads of the same recording (same duration within a few seconds and largely the same
 caption text) share one summary: write it once and copy the JSON to the other IDs. If a
-re-upload has no captions but a captioned copy exists, copy that transcript too.
+re-upload has no captions, copy a sibling's transcript only when the duration matches exactly
+**and** the title/channel show it is the same recording (e.g. "Entrevista com Prof Pierluigi",
+8806 s, twice). Never match by duration alone — short clips often share a length by chance.
 For many videos at once, split them into batches of ~40k transcript words per sub-agent.
+
+## Tags and filter
+
+Every video gets tags, built by `scripts/tags.py` at build time (no network, no agent):
+the YouTube **publish year**, up to 2 **format** tags (talk, interview, TV, radio, video lesson) and
+up to 3 **topic** tags from a fixed list, matched by keyword rules on the title, channel and English
+summary. Labels for both languages are in `LABELS`. Videos without a summary, or with wrong
+automatic tags, get their full format/topic list in `data/tags.json` (`{"<id>": ["talk", "reading"]}`;
+the year is always added). After adding videos, skim the tag counts and fix odd cases there.
+
+The list pages (`docs/index.html`, `docs/en.html`) have a sticky filter bar: accent-insensitive text
+search over title, channel and summaries, plus tag chips (OR within a group, AND across groups).
+Row tags are clickable; filter state lives in the URL (`?q=…&tag=msx&tag=2011`), and tags on the
+video pages link to the filtered list. READMEs show tags as plain text (GitHub can't run scripts).
 
 ## Conventions
 

@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Pierluigi Piazzi</h1>
 <p class="meta">Saber diverso · 40:06 · 22/04/2015 · <a href="https://www.youtube.com/watch?v=HlRpxuj3vBM" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2015">2015</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=sci-fi">Ficção científica</a><a class="tag" href="../index.html?tag=screens">Telas e internet</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/HlRpxuj3vBM" title="Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Comentário de Piazzi após uma sessão de &#x27;2001: Uma Odisseia no Espaço&#x27;, misturando física, astronomia, bastidores do filme e críticas à dependência da tecnologia.</b></p>
 <p>Gravação de um cineclube (o canal é &#x27;Saber diverso&#x27;) em que Piazzi comenta &#x27;2001: Uma Odisseia no Espaço&#x27; logo após a exibição, enquanto cenas do filme são relembradas na tela. Ele conta que viu o filme no lançamento, em 1968, quando dava aula de física num cursinho de Campinas: fechou uma sessão para seus 150 alunos e passou seis meses discutindo o filme com eles.</p><p>A primeira parte é de física. Piazzi explica que não sentimos o peso, e sim a força que se opõe a ele; em órbita não falta gravidade, há imponderabilidade, como quem é arrastado pela correnteza de um rio. Diz que longas missões causam descalcificação e problemas de equilíbrio, citando um cosmonauta russo, e que por isso a estação do filme gira para produzir uma força &#x27;centrípeta&#x27;, termo que ele diz ter tentado, sem sucesso, impor num manual de lavadora Brastemp. Fala também dos bilhões de sistemas solares da galáxia, das distâncias interestelares e da pressão atmosférica sobre o corpo.</p><p>Em seguida aborda a origem da obra: Arthur C. Clarke, ex-oficial da RAF, e o conto &#x27;A Sentinela&#x27;, base de um roteiro escrito antes do livro. Ressalta que a ficção científica inspira inventores, citando o celular da Motorola inspirado em &#x27;Jornada nas Estrelas&#x27; e Miguel Nicolelis, e menciona que seu editor, presente na sala, comprou os direitos de &#x27;2001&#x27; para relançar o livro. Propõe uma especulação: e se a mensagem dos alienígenas fosse a própria Lua, cujo tamanho aparente coincide exatamente com o do Sol nos eclipses?</p><p>Na leitura das cenas, comenta o osso que vira arma de guerra e a ideia de que muito do progresso tecnológico veio de guerras, incluindo a ida à Lua na Guerra Fria; as licenças poéticas; os banheiros espaciais; e o monólito que dispara um alarme ao ser tocado pela luz do Sol. Sobre o computador HAL, sugere que ele enlouquece por viver num mundo virtual, sem os sentidos humanos, e tira daí uma lição: sempre deixar uma saída manual, citando carros automáticos, aviões e um erro da Ferrari com Felipe Massa. Observa que os astronautas anotam com lápis e critica a &#x27;imbecilização&#x27; pelo tablet, lembrando que em sua época quem queria um videogame tinha de criá-lo.</p><p>No final, comenta a sobrevivência breve no vácuo, os efeitos especiais feitos sem computação gráfica e oferece uma das muitas interpretações possíveis do quarto final: os alienígenas fariam Bowman viver depressa para que ele morresse e renascesse como um novo ser, numa evolução comparável à do australopiteco, como na música de Strauss inspirada em Nietzsche. Lembra ainda que, no livro, o protagonista volta à Terra e impede uma guerra nuclear.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

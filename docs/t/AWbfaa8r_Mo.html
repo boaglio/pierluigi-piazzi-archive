@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Guia RÁPIDO para AUMENTAR a INTELIGÊNCIA - Prof Pierluigi (Como ser mais Inteligente)</h1>
 <p class="meta">Lugar da Mente · 9:49 · 07/11/2023 · <a href="https://www.youtube.com/watch?v=AWbfaa8r_Mo" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2023">2023</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=intelligence">Inteligência</a><a class="tag" href="../index.html?tag=reading">Leitura</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/AWbfaa8r_Mo" title="Guia RÁPIDO para AUMENTAR a INTELIGÊNCIA - Prof Pierluigi (Como ser mais Inteligente)" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Compilação de trechos de Piazzi sobre como aumentar a inteligência: QI dos países, estudar escrevendo, cinco passos e leitura em papel.</b></p>
 <p>Compilação do canal Lugar da Mente com trechos de palestras e de uma entrevista de Piazzi, apresentada com uma introdução de narrador.</p><p>Piazzi descreve a curva em sino do QI e cita médias: Inglaterra 100, Estados Unidos 98 (com piada sobre Bush), Japão 113 e Brasil 87. Como os cérebros são biologicamente idênticos, conclui que o ambiente japonês estimula a subir a &#x27;escada da inteligência&#x27; e o brasileiro a descer. Critica pedagogas que querem &#x27;respeitar a inteligência de cada um&#x27; e menciona o PISA de 2003, em que o Brasil ficou entre os últimos de 41 países. Ironiza as duas formas de tirar nota sem aprender: colar e estudar em cima da hora.</p><p>Retoma a metáfora de escrever no cerebelo como cinzelar pedra (andar de bicicleta, o latim aprendido aos 14 anos), alerta contra o abuso de fones de ouvido e recomenda procurar o livro certo abandonando os chatos. Cita o ditado chinês &#x27;ouço e esqueço, vejo e entendo, faço e aprendo&#x27;. Na entrevista, resume seus cinco passos para ficar mais inteligente: acreditar que é possível, evitar o que diminui a inteligência (como o cigarro), estudar pouco mas todo dia, fazer ginástica mental (palavras cruzadas, xadrez, charadas) e, o mais importante, ler muito.</p><p>Fecha dizendo que estudo é individual, que ler não é estudar, contando o caso do amigo que &#x27;estudava&#x27; 14 horas por dia no notebook, e que ler em tela retém menos de 30% do que ler em papel; por isso, imprimir e escrever, não sublinhar.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

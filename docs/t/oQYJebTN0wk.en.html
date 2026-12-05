@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>LINGUA AFIADA - PIERLUIGI PIAZZI - DICA 11 | PROGRAMA JB</h1>
 <p class="meta">Programa JB · 6:18 · 2011-08-16 · <a href="https://www.youtube.com/watch?v=oQYJebTN0wk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2011">2011</a><a class="tag" href="../en.html?tag=tv">TV</a><a class="tag" href="../en.html?tag=interview">Interview</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/oQYJebTN0wk" title="LINGUA AFIADA - PIERLUIGI PIAZZI - DICA 11 | PROGRAMA JB" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Interview on Programa JB&#x27;s Língua Afiada segment (2011) in which Piazzi names three big mistakes of Brazilian education, the worst being studying for tests.</b></p>
 <p>On Programa JB&#x27;s Língua Afiada segment, the host asks Piazzi how education is doing in Brazil. He says it is terrible, cites the country in 85th place in international tests and says official figures showing improvement are manipulated. To fix it, he proposes &quot;changing the rules of the game&quot; and correcting three mistakes.</p><p>The first is bad behaviour in class, which he partly blames on the ECA (child and adolescent statute) having stripped teachers of authority. The second is that schools create hatred of reading instead of pleasure, for example by handing Iracema to a 12-year-old. The third, &quot;the gravest&quot;, is studying for tests: those who do it get grades and diplomas but do not learn. He advocates studying a little every day, since the learning rhythm is circadian: class, after-class study (more important than the class) and a good night&#x27;s sleep. He says 99% of Brazilian students do not know how to study and blames the 91% failure rate in the OAB bar exam on courses taken only for grades. The host announces a talk of his in Santos on 24 August.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

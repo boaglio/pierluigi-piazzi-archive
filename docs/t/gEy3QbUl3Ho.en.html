@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Palestra prof Pierluigi Piazzi</h1>
 <p class="meta">Saber diverso · 1:27:45 · 2015-04-21 · <a href="https://www.youtube.com/watch?v=gEy3QbUl3Ho" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2015">2015</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=reading">Reading</a><a class="tag" href="../en.html?tag=brain">Brain</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/gEy3QbUl3Ho" title="Palestra prof Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Talk from around 2010, with audience questions, in which Piazzi names Brazilian students&#x27; three mistakes and argues for daily study and reading for pleasure.</b></p>
 <p>Recording of a talk with audience questions and poor audio: the automatic transcript is badly garbled and several passages are unintelligible, so this summary covers only what can be made out. Piazzi says he is 67 and has taught since 18, which places the talk around 2010. He introduces himself through his path: science fiction since childhood, his first (analog) computer in 1961, computing books in the 1980s, teaching computer engineering and, finally, studying the brain as a reader and translator of neuroscience.</p><p>He returns to the difference between pupil and student (the line the Folha de Londrina put on its front page) and says attending class and studying are different activities, citing brain scans showing different regions active in each. He recalls PISA 2003, where Brazil ranked near the bottom of 41 countries, and says the director of a federal institute with an engineering course in Governador Valadares adopted his ideas with good results. In his view the country only climbs out of the pit if students stop making three mistakes: misbehaving in class (partly blamed on the ECA statute, which stripped teachers of authority), not reading, and studying for tests.</p><p>He explains the brain in three parts (cerebellum, limbic system as temporary memory, cortex as permanent memory), deep sleep and REM sleep, when temporary memory is cleared and part of it is written to the cortex, and children&#x27;s need for at least eight hours of sleep. Hence the rule &quot;class given, class studied&quot;: study a little every day, on the same day as the class. He illustrates with someone who saves for two and a half years to study full time for six months, which he says yields less than an hour a day would, and with the heart attack he had in 2001: the doctor who saved him had been his student and studied little but daily. He also says he learned Portuguese by reading Reader&#x27;s Digest (Seleções) and, as a student, prepared cheat sheets he never used, since making them was itself studying.</p><p>On reading, he criticises literature faculties and teachers who start with Machado de Assis, mentions Fahrenheit 451 and Asimov, and repeats the stories of his son Adriano, who found his book in The Hobbit, and of the Corinthians fan who became a poet. He reads a letter from Paula, 21, from Salvador, always top of her class, who failed the entrance exam from studying for tests. He describes the savant who memorised thousands of books without understanding them (children &quot;obese with information and anorexic in knowledge&quot;) and answers questions on school reading lists, suggesting students choose their own books. Finally he discusses internet dependence and an experiment of his in which teachers found far more errors proofreading on paper than on screen, which he attributes to reflected versus emitted light.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

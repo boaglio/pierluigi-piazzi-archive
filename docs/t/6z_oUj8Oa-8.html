@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>CutGems #01 Prof PIERLUIGI PIAZZI Ensina a Aprender - Compacto A Escada da Inteligência. Jóias Raras</h1>
 <p class="meta">CutGems · 9:10 · 16/10/2021 · <a href="https://www.youtube.com/watch?v=6z_oUj8Oa-8" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2021">2021</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=intelligence">Inteligência</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/6z_oUj8Oa-8" title="CutGems #01 Prof PIERLUIGI PIAZZI Ensina a Aprender - Compacto A Escada da Inteligência. Jóias Raras" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Compacto de palestra em que Piazzi resume a neuropedagogia: estudar é escrever, aula serve para entender, sobe-se um degrau de inteligência por dia.</b></p>
 <p>Montagem compacta, feita pelo canal CutGems, de trechos de uma palestra em que Piazzi se propõe a explicar de forma sintética o que é &#x27;neuropedagogia&#x27;. Ele compara o computador, rápido e idiota, ao cérebro, lento e genial e equivalente a uns 15 mil computadores, e afirma que no fundo todo mundo é um gênio.</p><p>Como quem fala errado pensa errado, distingue aluno (quem assiste às aulas, de forma passiva) de estudante (quem estuda). Para ele, estudar é exclusivamente escrever à mão: ler um texto com lápis e papel e anotar o que for importante, resolver exercícios, montar vocabulários; o que grava é o ato de escrever, não o papel, que pode ir para o lixo, e escrever à mão ativa mais regiões do cérebro do que digitar. Aula serve para entender, não para aprender, e a lição de casa é o objetivo, não um complemento da aula.</p><p>Em seguida explica a &#x27;escada da inteligência&#x27;, em que se sobe um degrau por dia, e o papel do cerebelo, do sistema límbico e do córtex. Com o exemplo da formiga de seis patas e da aranha de oito, mostra que a informação recebida em aula só passa para o córtex durante o sono REM se for trabalhada ativamente no mesmo dia; a emoção também grava, como a piada do professor ou o 11 de Setembro. Conclui com as três etapas diárias, entender na aula, aprender estudando sozinho e fixar dormindo, e o lema &#x27;aula dada, aula estudada hoje&#x27;.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

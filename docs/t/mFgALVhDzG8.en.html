@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Aprendendo Inteligência Palestra Prof Pierluigi Piazzi (pequeno trecho)</h1>
 <p class="meta">Edna Yay · 7:04 · 2017-05-23 · <a href="https://www.youtube.com/watch?v=mFgALVhDzG8" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2017">2017</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=teachers">Teachers</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/mFgALVhDzG8" title="Aprendendo Inteligência Palestra Prof Pierluigi Piazzi (pequeno trecho)" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Excerpt from &#x27;Aprendendo Inteligência&#x27; in which Piazzi separates good pupils from good students and says studying is solitary, active and handwritten.</b></p>
 <p>In this lecture excerpt, apparently given to an audience of literacy teachers, Piazzi recounts that a journalist from the Folha de Londrina newspaper asked him why the Brazilian education system is among the worst in the world. His answer, which made the front page, was that Brazil has millions of pupils and very few students.</p><p>He explains that parents, teachers and schools want good pupils, meaning people who do well on tests, get good grades, pass the year and earn a diploma without learning anything. As an example, he says he taught some 100,000 pre-university prep course pupils, many from the best schools in São Paulo with excellent report cards, who arrived &#x27;mentally virgin&#x27;.</p><p>The difference, according to Piazzi, is that a pupil attends classes while a student studies. Attending a class is collective and passive: in a lecture, the teacher is the one working. Studying is the opposite, individual and active. That is why, he says, there is no such thing as a study group, only work groups or research groups. He jokes that his classes had 200 pupils and he never had to send anyone out of the room.</p><p>His practical advice is that you only study by writing: when reading a geography text, take a pencil and paper and note down everything important, as if preparing a cheat sheet, which develops the power of synthesis. He insists on handwriting rather than typing, because what you write goes to the brain&#x27;s &#x27;hard drive&#x27; and what you type goes to the computer&#x27;s.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

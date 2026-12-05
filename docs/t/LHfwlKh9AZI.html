@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Plug Eldorado nº 251 - 07/02/2009 - Pierluigi Piazzi e Tarcisio de Carvalho</h1>
 <p class="meta">Inteligência e Conhecimento · 56:40 · 16/07/2020 · <a href="https://www.youtube.com/watch?v=LHfwlKh9AZI" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2020">2020</a><a class="tag" href="../index.html?tag=radio">Rádio</a><a class="tag" href="../index.html?tag=msx">MSX</a><a class="tag" href="../index.html?tag=computing">Informática</a><a class="tag" href="../index.html?tag=reading">Leitura</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/LHfwlKh9AZI" title="Plug Eldorado nº 251 - 07/02/2009 - Pierluigi Piazzi e Tarcisio de Carvalho" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Edição 251 do programa de rádio Plug Eldorado (fevereiro de 2009), em que Piazzi e Tarcísio de Carvalho respondem dúvidas de informática dos ouvintes.</b></p>
 <p>Programa semanal de informática da rádio Eldorado, apresentado por Tarcísio de Carvalho e Piazzi, com o técnico Jefferson, responsável pelo novo site Intermática. A dupla lê e-mails de ouvintes e responde com bom humor; nem sempre a transcrição permite saber qual dos dois está falando.</p><p>No início comentam a queda do spam na caixa de e-mail da rádio e lembram que filtros como o do Google às vezes marcam mensagens legítimas como spam. Depois tentam diagnosticar um PC que não mostra nada na tela: se a tela do BIOS aparece, o problema estaria no carregamento do Windows e a solução seria pôr o CD como primeira opção de boot; se nada aparece, pode ser placa de vídeo ou monitor. Um ouvinte recomenda o Media Player Classic com pacotes de codecs, que os apresentadores elogiam por ser leve e não precisar de instalação, e eles alertam para falsos arquivos AVI que, ao buscar o codec, levam o usuário a baixar vírus. Piazzi aproveita para falar de uma &quot;regressão intelectual&quot;: do livro aos quadrinhos, do texto na internet ao vídeo, as pessoas teriam se tornado absorvedoras de televisão.</p><p>Outros temas: um notebook lento por causa do iTunes e do antivírus Avast; sites de teste de QI que pedem o número do celular, que eles veem como golpe de quadrilhas que montam perfis a partir do Orkut para sequestros falsos; e a proposta de Piazzi de bloquear celulares em presídios com gaiolas de Faraday feitas de tela de galinheiro aterrada, criticando quem &quot;dorme nas aulas de física&quot;.</p><p>Piazzi conta que, na época da revista Micro Hobby, programas eram publicados em BASIC para serem digitados à mão, e lembra um leitor de código de barras para MSX. Explica como usou o algoritmo de Gauss para a data da Páscoa para criar um calendário perpétuo com feriados móveis, agora oferecido em planilha no site. Defende ainda um ano de 364 dias com um dia &quot;fora da semana&quot;, para que o calendário fosse sempre igual, e diz que isso não é feito por estupidez da humanidade.</p><p>No fim, recomendam mais memória para um computador lento com Windows Vista, Office 2007 e Nero 8; corrigem, após broncas de ouvintes, o nome do ajudante de Pepe Legal (Babalu); indicam o DBAN para apagar de vez o disco antes de doar um computador; e Piazzi conta de um aluno que aprendeu inglês só para ler o último Harry Potter, sugerindo a uma ouvinte que aprenda o básico em vez de reinstalar o Windows em português.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

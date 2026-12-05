@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Pierluigi Piazzi: &quot;Assistir à aula e estudar a aula no mesmo dia&quot;. Eis a fórmula para aprender.</h1>
 <p class="meta">JoseMarcioCastroAlves1953 · 4:39 · 05/11/2021 · <a href="https://www.youtube.com/watch?v=FmXl2WcvSfA" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2021">2021</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=brain">Cérebro</a><a class="tag" href="../index.html?tag=brazil-education">Educação no Brasil</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/FmXl2WcvSfA" title="Pierluigi Piazzi: &quot;Assistir à aula e estudar a aula no mesmo dia&quot;. Eis a fórmula para aprender." allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Homenagem que mistura trechos de Piazzi sobre alfabetização e memória com depoimentos de ex-alunos sobre a regra &#x27;aula dada, aula estudada hoje&#x27;.</b></p>
 <p>Montagem de homenagem que abre com um trecho de palestra de Piazzi. Ele compara a professora normalista de 50 anos atrás, que com a cartilha Caminho Suave mandava a criança copiar &#x27;casa&#x27; várias vezes para &#x27;carimbar&#x27; a grafia, com a pedagogia construtivista inspirada em Vygotsky e Piaget, que deixaria a criança construir sozinha a escrita e depois exigiria uma nova rede neural para corrigi-la. Ele alerta também que há uma janela em que a criança que entendeu a multiplicação precisa decorar a tabuada.</p><p>O restante é sobretudo depoimentos de admiradores, como uma pessoa que assistiu a três palestras dele em 2013, que repetem a fórmula &#x27;aula dada, aula estudada no mesmo dia, antes de uma noite de sono&#x27;: assistir à aula para entender, estudar para aprender e dormir para fixar.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

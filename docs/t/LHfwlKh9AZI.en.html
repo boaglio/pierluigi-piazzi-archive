@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Plug Eldorado nº 251 - 07/02/2009 - Pierluigi Piazzi e Tarcisio de Carvalho</h1>
 <p class="meta">Inteligência e Conhecimento · 56:40 · 2020-07-16 · <a href="https://www.youtube.com/watch?v=LHfwlKh9AZI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2020">2020</a><a class="tag" href="../en.html?tag=radio">Radio</a><a class="tag" href="../en.html?tag=msx">MSX</a><a class="tag" href="../en.html?tag=computing">Computing</a><a class="tag" href="../en.html?tag=reading">Reading</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/LHfwlKh9AZI" title="Plug Eldorado nº 251 - 07/02/2009 - Pierluigi Piazzi e Tarcisio de Carvalho" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Episode 251 of the radio show Plug Eldorado (February 2009), in which Piazzi and Tarcísio de Carvalho answer listeners&#x27; computer questions.</b></p>
 <p>A weekly computing programme on Rádio Eldorado, presented by Tarcísio de Carvalho and Piazzi, with technician Jefferson, who runs the new Intermática website. The pair read listeners&#x27; e-mails and answer with humour; the transcript does not always make clear which of the two is speaking.</p><p>They begin by noting a drop in spam in the station&#x27;s inbox and warn that filters such as Google&#x27;s sometimes flag real messages as spam. They then try to diagnose a PC that shows nothing on screen: if the BIOS screen appears, the problem would be Windows loading and the fix is to set the CD as the first boot option; if nothing appears, it may be the video card or monitor. A listener recommends Media Player Classic with codec packs, which the hosts praise as light and install-free, and they warn about fake AVI files that, when looking for a codec, lead users to download viruses. Piazzi uses this to describe an &quot;intellectual regression&quot;: from books to comics, from web text to video, people have become television absorbers.</p><p>Other topics: a laptop slowed down by iTunes and the Avast antivirus; IQ-test sites that ask for a mobile number, which they see as a scam by gangs that build profiles from Orkut for fake kidnapping calls; and Piazzi&#x27;s proposal to block mobile phones in prisons with Faraday cages made of earthed chicken wire, mocking officials who &quot;sleep through physics class&quot;.</p><p>Piazzi recalls that in the days of Micro Hobby magazine, programs were printed in BASIC for readers to type in by hand, and mentions a barcode reader for MSX. He explains how he used Gauss&#x27;s Easter algorithm to build a perpetual calendar with movable holidays, now offered as a spreadsheet on the site. He also proposes a 364-day year with one day &quot;outside the week&quot;, so the calendar would never change, and says it is not done because humanity is stupid.</p><p>At the end they recommend more memory for a slow computer running Windows Vista, Office 2007 and Nero 8; correct, after listeners&#x27; complaints, the name of Pepe Legal&#x27;s sidekick (Babalu); recommend DBAN to wipe a disk before donating a computer; and Piazzi tells of a student who learned English just to read the last Harry Potter, suggesting a listener learn basic English rather than reinstall Windows in Portuguese.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

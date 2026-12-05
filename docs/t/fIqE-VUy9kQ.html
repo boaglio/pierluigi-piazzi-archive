@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Palestra - Aprendendo inteligencia ( profº Pierluigi Piazzi)</h1>
 <p class="meta">Alexandra Silveira · 37:34 · 21/02/2013 · <a href="https://www.youtube.com/watch?v=fIqE-VUy9kQ" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2013">2013</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a><a class="tag" href="../index.html?tag=exams">Provas e concursos</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/fIqE-VUy9kQ" title="Palestra - Aprendendo inteligencia ( profº Pierluigi Piazzi)" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra a alunos de colégio adventista em que Piazzi distingue aluno de estudante, explica a fixação da memória e prega &#x27;aula dada, aula estudada hoje&#x27;.</b></p>
 <p>Palestra &#x27;Aprendendo Inteligência&#x27; para alunos adolescentes de uma escola adventista, com trilha musical e aplausos inseridos na edição. Piazzi abre dizendo que seus alunos de engenharia da computação calcularam que o cérebro equivale a uma rede de 15 mil computadores, e que todos são, no fundo, gênios. A linguagem que o programa é a própria fala: o ser humano pensa porque fala, e ele, que diz falar cinco idiomas e ter visitado escolas em 42 países, pensa de modo diferente em cada um.</p><p>Repete a frase que saiu na Folha de Londrina: o Brasil tem milhões de alunos e pouquíssimos estudantes. Assistir aula é coletivo e passivo; estudar é solitário e ativo. Não existe grupo de estudo, e só se estuda escrevendo e desenhando à mão, como quem prepara uma &#x27;cola&#x27;, sem digitar nem usar marca-texto amarelo. Conta o caso de um colega que &#x27;estudava&#x27; 14 horas por dia lendo e fichando no computador; Piazzi jogou o notebook no lixo, deu-lhe um lápis, e o colega depois escreveu dizendo que não conseguia mais esquecer nada.</p><p>Afirma que aula não foi feita para aprender, mas para entender: o professor explica, e o aprendizado acontece quando o aluno vira estudante em casa. Lembra que, no Anglo, o segredo do sucesso, com mais da metade das vagas de Medicina da USP, não estava nas aulas, mas no salão do terceiro andar onde centenas de alunos estudavam em silêncio. Apresenta seus livros, inclusive o que traz uma prova sem respostas no fim, e a escada da inteligência, de degraus baixos, que exige três coisas feitas certo a cada dia.</p><p>Aponta três erros: conversar na aula, que prejudica os outros; não ler, pois diz que em duas de cada três questões do Enem a resposta está no enunciado, e chama quem não gosta de ler de &#x27;verme rastejante no lodo da ignorância&#x27;, pedindo aos leitores que &#x27;adotem um verme&#x27;; e estudar para a prova, que chama de câncer do sistema educacional, citando quem precisa de cursinho para a OAB ou para a residência.</p><p>Explica cerebelo, sistema límbico e córtex com os exemplos da bicicleta, de um passeio em Varginha e da aranha de oito patas versus a formiga de seis: o que é trabalhado de lápis na mão no mesmo dia passa ao córtex durante o sono. Recomenda estudar pouco, mas todo dia, cochilar no máximo 15 minutos e não trocar o sono pelo Facebook. Fala de suas viagens pelo país e diz que essa geração é &#x27;azarada&#x27;: mais gente e menos empregos, como os bancários trocados por caixas eletrônicos, e que só a inteligência abrirá portas. Lê o e-mail de Paula, de Salvador, boa aluna reprovada nos vestibulares, e encerra com &#x27;aula dada, aula estudada hoje&#x27; e &#x27;leia&#x27;. Um trecho final, parece que de outra parte, fala de estudar ouvindo música sem letra em idioma conhecido.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

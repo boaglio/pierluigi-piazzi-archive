@@ -8,6 +8,8 @@ import json
 import os
 import re
 
+import tags as tagmod
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://boaglio.github.io/pierluigi-piazzi-archive/"
 WIKI = "https://pt.wikipedia.org/wiki/Pierluigi_Piazzi"
@@ -35,6 +37,9 @@ TXT = {
                   "por canais diferentes; todas as cópias foram mantidas.",
         cols=("#", "Foto", "Vídeo", "Data", "Visualizações / Curtidas", "Resumo breve", "Resumo",
               "Transcrição"),
+        f_search="Buscar por título, canal ou resumo…", f_year="Ano", f_format="Formato",
+        f_topic="Assunto", f_clear="Limpar filtros", f_shown="{n} de {t} vídeos", f_none="Nenhum vídeo encontrado.",
+        tags_l="Tags",
         read="Ler resumo", open_t="Abrir", watch="Assistir no YouTube", back="Voltar à lista",
         t_title="Transcrição", s_title="Resumo",
         t_note="Transcrição automática gerada pelo YouTube, em português, sem revisão: pode conter erros "
@@ -60,6 +65,9 @@ TXT = {
                   "re-uploaded by different channels; all copies are kept.",
         cols=("#", "Photo", "Video", "Date", "Views / Likes", "Brief summary", "Summary",
               "Transcript"),
+        f_search="Search by title, channel or summary…", f_year="Year", f_format="Format",
+        f_topic="Topic", f_clear="Clear filters", f_shown="{n} of {t} videos", f_none="No videos found.",
+        tags_l="Tags",
         read="Read summary", open_t="Open", watch="Watch on YouTube", back="Back to the list",
         t_title="Transcript", s_title="Summary",
         t_note="Automatic YouTube captions in Portuguese (the language of the video), unreviewed: they may "
@@ -81,7 +89,22 @@ def load():
         r["summ"] = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
         tp = os.path.join(ROOT, "data", "transcripts", f"{r['id']}.txt")
         r["transcript"] = open(tp, encoding="utf-8").read() if os.path.exists(tp) else ""
+    overrides = tagmod.load_overrides(ROOT)
+    for r in rows:
+        r["tags"] = tagmod.tags_for(r, overrides)
     return rows, updated
+
+
+def tag_chips(r, lang, page_base=None):
+    """Tag chips: buttons on the list page (page_base None), links to the list elsewhere."""
+    out = []
+    for t in r["tags"]:
+        lbl = html.escape(tagmod.label(t, lang))
+        if page_base is None:
+            out.append(f'<button type="button" class="tag" data-tag="{t}">{lbl}</button>')
+        else:
+            out.append(f'<a class="tag" href="{page_base}?tag={t}">{lbl}</a>')
+    return '<span class="tags">' + "".join(out) + "</span>"
 
 
 def tpage(r, lang):
@@ -109,22 +132,29 @@ def nice_date(iso, T):
 def row_html(i, r, T, lang, base):
     url = f"https://www.youtube.com/watch?v={r['id']}"
     t, c = html.escape(r["title"]), html.escape(r["channel"])
-    return (f'<tr><td>{i}</td>'
+    if base:  # README: tags as plain text
+        tagline = "🏷️ " + " · ".join(tagmod.label(x, lang) for x in r["tags"])
+        tags_html = f'<br><sub>{html.escape(tagline)}</sub>'
+    else:
+        tags_html = tag_chips(r, lang)
+    return (f'<tr data-tags="{" ".join(r["tags"])}"><td>{i}</td>'
             f'<td><a href="{url}" {NT}><img src="https://i.ytimg.com/vi/{r["id"]}/mqdefault.jpg" '
             f'width="200" alt="{t}" loading="lazy"></a></td>'
-            f'<td><a href="{url}" {NT}><b>{t}</b></a><br><sub>{c} · {dur(r["duration_sec"])}</sub></td>'
+            f'<td><a href="{url}" {NT}><b>{t}</b></a><br><sub>{c} · {dur(r["duration_sec"])}</sub>{tags_html}</td>'
             f'<td>{T["date"](r["upload_date"])}</td>'
             f'<td>👁️ {num(r["views"], T["na"], T["sep"])}<br>👍 {num(r["likes"], T["hidden"], T["sep"])}</td>'
-            f'<td>{summ_cell(r, lang, "brief")}</td><td>{summ_cell(r, lang, "summary", T)}</td>'
+            f'<td>{summ_cell(r, lang, "brief")}</td><td>{summ_cell(r, lang, "summary", T, base)}</td>'
             f'<td><a href="{base}{tpage(r, lang)}" {NT}>📄 {T["open_t"]}</a></td></tr>')
 
 
-def summ_cell(r, lang, kind, T=None):
+def summ_cell(r, lang, kind, T=None, base=""):
     text = r["summ"].get(lang, {}).get(kind, "")
     if not text:
         return "—"
     if kind == "brief":
         return html.escape(text)
+    if base:  # README: GitHub stops rendering READMEs over 512 KB, so link to the video page instead
+        return f'<a href="{base}{tpage(r, lang)}#summary" {NT}>📖 {T["read"]}</a>'
     return f'<details><summary>{T["read"]}</summary>{paras(text)}</details>'
 
 
@@ -200,6 +230,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 """
 
@@ -228,13 +275,69 @@ def page(rows, updated, T, lang):
            f'<a href="#short">{T["short"]} ({T["shortd"]}): {len(short)}</a></nav>',
            f'<p class="note">{T["stats_note"].format(d=nice_date(updated, T))}</p>',
            f'<p class="note">{T["date_note"]}</p>']
+    out += [filter_bar(rows, T, lang)]
     for anchor, heading, items in (("long", T["long"], long_), ("short", T["short"], short)):
-        out += [f'<h2 id="{anchor}">{heading}</h2>', "<table>",
-                "<tr>" + "".join(f"<th>{c}</th>" for c in T["cols"]) + "</tr>"]
+        out += [f'<section data-total="{len(items)}"><h2 id="{anchor}">{heading} <small class="count"></small></h2>',
+                "<table>", "<tr>" + "".join(f"<th>{c}</th>" for c in T["cols"]) + "</tr>"]
         out += [row_html(i, r, T, lang, "") for i, r in enumerate(items, 1)]
-        out += ["</table>"]
+        out += ["</table></section>"]
+    out += [f'<p class="empty" hidden>{T["f_none"]}</p>', f"<script>{FILTER_JS}</script>"]
     out += [f'<footer><a href="{readme_url}" {NT}>GitHub</a></footer>', "</div>\n</body>\n</html>\n"]
     return "\n".join(out)
+
+
+def filter_bar(rows, T, lang):
+    from collections import Counter
+    count = Counter(t for r in rows for t in r["tags"])
+    years = sorted((t for t in count if t.isdigit()), reverse=True)
+    groups = [("year", T["f_year"], years),
+              ("format", T["f_format"], [t for t in tagmod.FORMATS if t in count]),
+              ("topic", T["f_topic"], sorted((t for t in tagmod.TOPICS if t in count),
+                                             key=lambda t: tagmod.label(t, lang)))]
+    out = ['<div class="filters">',
+           f'<input type="search" id="q" placeholder="{T["f_search"]}" aria-label="{T["f_search"]}">']
+    for gid, name, tags_ in groups:
+        out.append(f'<div class="fgroup" data-group="{gid}"><b>{name}</b>' + "".join(
+            f'<button type="button" class="tag" data-tag="{t}">{html.escape(tagmod.label(t, lang))}'
+            f'<small>{count[t]}</small></button>' for t in tags_) + "</div>")
+    shown = T["f_shown"].replace("{n}", '<span id="n"></span>').replace("{t}", str(len(rows)))
+    out.append(f'<div class="fstatus"><span>{shown}</span>'
+               f'<button type="button" id="clear" hidden>✕ {T["f_clear"]}</button></div></div>')
+    return "\n".join(out)
+
+
+# Filter: text search (accent/case-insensitive, all words must match) + tags
+# (OR inside a group, AND across groups). State is kept in the URL: ?q=...&tag=a&tag=b
+FILTER_JS = r"""
+(function(){
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const rows=[...document.querySelectorAll('tr[data-tags]')];
+rows.forEach(r=>{r._t=r.dataset.tags.split(' ');r._x=norm(r.textContent)});
+const group={};document.querySelectorAll('.fgroup').forEach(g=>g.querySelectorAll('.tag').forEach(b=>group[b.dataset.tag]=g.dataset.group));
+const q=document.getElementById('q'),sel=new Set();
+const p=new URLSearchParams(location.search);q.value=p.get('q')||'';p.getAll('tag').forEach(t=>group[t]&&sel.add(t));
+function apply(push){
+  const words=norm(q.value).split(/\s+/).filter(Boolean),by={};
+  sel.forEach(t=>(by[group[t]]=by[group[t]]||[]).push(t));
+  let n=0;
+  rows.forEach(r=>{const ok=words.every(w=>r._x.includes(w))&&Object.values(by).every(g=>g.some(t=>r._t.includes(t)));r.hidden=!ok;if(ok)n++});
+  document.querySelectorAll('section[data-total]').forEach(s=>{const v=s.querySelectorAll('tr[data-tags]:not([hidden])').length;
+    s.hidden=!v;s.querySelector('.count').textContent=(words.length||sel.size)?'('+v+')':''});
+  document.querySelectorAll('.tag[data-tag]').forEach(b=>b.classList.toggle('on',sel.has(b.dataset.tag)));
+  document.getElementById('n').textContent=n;
+  document.querySelector('.empty').hidden=n>0;
+  document.getElementById('clear').hidden=!(words.length||sel.size);
+  if(push){const u=new URLSearchParams();if(q.value.trim())u.set('q',q.value.trim());sel.forEach(t=>u.append('tag',t));
+    history.replaceState(null,'',(u.toString()?'?'+u:location.pathname)+location.hash)}
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button.tag');if(!b)return;
+  const t=b.dataset.tag;sel.has(t)?sel.delete(t):sel.add(t);apply(true);
+  if(!b.closest('.filters'))document.querySelector('.filters').scrollIntoView({behavior:'smooth'})});
+let timer;q.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>apply(true),120)});
+document.getElementById('clear').addEventListener('click',()=>{q.value='';sel.clear();apply(true)});
+apply(false);
+})();
+"""
 
 
 def transcript_page(r, T, lang):
@@ -263,10 +366,11 @@ def transcript_page(r, T, lang):
            f"<h1>{t}</h1>",
            f'<p class="meta">{html.escape(r["channel"])} · {dur(r["duration_sec"])} · {T["date"](r["upload_date"])} · '
            f'<a href="{url}" {NT}>{T["watch"]}</a></p>',
+           tag_chips(r, lang, back),
            f'<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{t}" '
            'allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>']
     if summ.get("summary"):
-        out += [f'<h2>{T["s_title"]}</h2>', f'<p><b>{html.escape(summ.get("brief", ""))}</b></p>',
+        out += [f'<h2 id="summary">{T["s_title"]}</h2>', f'<p><b>{html.escape(summ.get("brief", ""))}</b></p>',
                 paras(summ["summary"]), f'<p class="note">{T["s_note"]}</p>']
     out += [f'<h2>{T["t_title"]}</h2>']
     out += ([f'<p class="note">{T["t_note"]}</p>', '<div class="transcript">'] + body + ["</div>"]

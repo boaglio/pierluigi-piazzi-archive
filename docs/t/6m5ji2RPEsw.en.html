@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>VOCÊ FOI MARCADO! O Fenômeno do IMPRINTING - Prof. PIERLUIGI PIAZZI</h1>
 <p class="meta">Cortes &quot;Gnósticos&quot; · 6:29 · 2024-06-02 · <a href="https://www.youtube.com/watch?v=6m5ji2RPEsw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2024">2024</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=computing">Computing</a><a class="tag" href="../en.html?tag=parenting">Parenting</a><a class="tag" href="../en.html?tag=brazil-education">Brazilian education</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/6m5ji2RPEsw" title="VOCÊ FOI MARCADO! O Fenômeno do IMPRINTING - Prof. PIERLUIGI PIAZZI" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Talk excerpt in which Piazzi explains the imprinting discovered by Konrad Lorenz and argues for correcting children&#x27;s mistakes early, such as spelling and multiplication tables.</b></p>
 <p>A clip from a talk. Piazzi opens by saying a &#x27;generation of the mentally disabled&#x27; is being created by the foolish use of computers, recalling that he programmed his first computer in 1967 and hosted a computing show on Rádio Eldorado.</p><p>He explains imprinting (the &#x27;stamp&#x27;): a duckling, on hatching, takes the first large moving thing it sees as its mother. He credits the discovery to Konrad Lorenz, who he says won the Nobel Prize and founded ethology, a science he says is not even mentioned in education degrees. He shows images of ducklings following Lorenz and a dog, and cites the film &#x27;A.I.&#x27;, in which a robot is &#x27;stamped&#x27; by a phrase. He claims a child goes through thousands of imprintings.</p><p>As an example, he contrasts the old normal-school teacher using the Caminho Suave primer, who immediately corrected a child writing &#x27;casa&#x27; with a z and had it rewritten with an s, with today&#x27;s teacher trained in Vygotsky and Piaget who does not correct. For Piazzi the error gets stamped in and the adult needs a &#x27;neurological bypass&#x27;. He concludes that if multiplication tables are not memorized in the right window, the child loses opportunities that do not come back.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

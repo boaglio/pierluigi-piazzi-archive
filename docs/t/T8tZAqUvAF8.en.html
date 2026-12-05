@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Super entrevista do Professor Pierluigi Piazzi Neuroaprendizagem</h1>
 <p class="meta">Mino Tauro · 9:05 · 2025-03-08 · <a href="https://www.youtube.com/watch?v=T8tZAqUvAF8" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2025">2025</a><a class="tag" href="../en.html?tag=interview">Interview</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=brain">Brain</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/T8tZAqUvAF8" title="Super entrevista do Professor Pierluigi Piazzi Neuroaprendizagem" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Short interview at a Supera educators&#x27; meeting in which Piazzi explains how the brain learns and criticises scheduled tests and social media.</b></p>
 <p>Recorded after a lecture by Piazzi at the first national meeting of Supera educators, this short interview opens with a question about what neuroscience contributes to education. Piazzi says the discussion has moved to the brain, the physical support of the mind, and that an education system ignoring its peculiarities is trying to install software on incompatible hardware, which is why he considers the Brazilian system one of the worst in the world.</p><p>He describes two features of the brain: it learns a little every day, and each piece of learning causes physical changes in its circuits, limited by a mechanism that preserves the integrity of the self; when that mechanism fails, he cites the idiot savant. The correct cycle, within 24 hours, is getting information in class, turning it into knowledge through homework and exercises, and fixing it during sleep. In Brazil, he says, pupils cram the night before, get the grade and forget, making school a huge farce. He proposes surprise tests or daily tests and a focus on after-class work, noting that mathematics is learned &#x27;by the wrist&#x27;, and that someone attending high school, a prep course and extra classes has no time to study.</p><p>On technology, he states that handwriting fixes learning while typing does not, and that reading on paper works better than on a screen, citing an experiment by the Folha de S.Paulo newspaper with paper and tablet subscribers. He says compulsive social media use creates dependence and lowers intelligence, like any drug. His message to parents is to stop wanting their child to be a good pupil and make them a good student, because good grades follow.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

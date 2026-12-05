@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Workshop Formare 2012 [Alstom]: palestra &quot;Estimulando Inteligência&quot;, com o prof. Pier</h1>
 <p class="meta">Fundação Iochpe · 8:05 · 10/05/2012 · <a href="https://www.youtube.com/watch?v=H_oVCLkpCnw" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2012">2012</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=computing">Informática</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/H_oVCLkpCnw" title="Workshop Formare 2012 [Alstom]: palestra &quot;Estimulando Inteligência&quot;, com o prof. Pier" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Trecho da palestra &#x27;Estimulando Inteligência&#x27; (Formare 2012) em que Piazzi compara cérebro e computador para explicar por que o sono grava o estudo.</b></p>
 <p>Trecho da palestra &#x27;Estimulando Inteligência&#x27; feita por Piazzi no Workshop Formare 2012 da Fundação Iochpe, para participantes do programa (a próxima reunião regional, ele menciona, seria em Três Corações). O vídeo começa no meio da explicação sobre o cérebro.</p><p>Piazzi diz que o cerebelo aprende para sempre habilidades de equilíbrio e ritmo, como andar de bicicleta, e que o córtex também guarda para sempre, mas tudo passa antes pelo sistema límbico, a &#x27;porta de entrada&#x27;, onde a informação entra e sai com facilidade. Usa o exemplo da aranha, que não é inseto por ter oito patas: o que foi ouvido em aula só é copiado para o córtex durante o sono se, no mesmo dia, for trabalhado ativamente com lápis e papel.</p><p>Compara o sistema límbico à memória RAM e o córtex ao HD de um computador, que salva copiando. Critica o estudo para a prova e a mãe que manda o filho estudar porque tem prova amanhã. Cita um estudo segundo o qual seriam necessários uns quatro séculos de estudo intenso para esgotar a capacidade do córtex, de modo que todos morrem com a maior parte do potencial sem uso. Encerra explicando que as redes neurais só se reconfiguram durante o sono, como trocar o pneu de um carro, que precisa estar parado.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

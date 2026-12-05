@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>COMO ESTUDAR - APRENDENDO A APRENDER - Pierluigi Piazzi/Professor Pier</h1>
 <p class="meta">Reitere · 26:57 · 2023-05-08 · <a href="https://www.youtube.com/watch?v=nC6T4i8CwD0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2023">2023</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=intelligence">Intelligence</a><a class="tag" href="../en.html?tag=brain">Brain</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/nC6T4i8CwD0" title="COMO ESTUDAR - APRENDENDO A APRENDER - Pierluigi Piazzi/Professor Pier" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>A compilation of lecture excerpts in which Piazzi distinguishes pupils from students and explains studying by handwriting on the same day as the class.</b></p>
 <p>A montage of excerpts from Piazzi&#x27;s lectures, in one of which he says he is 69, put together by the channel around the theme of how to study.</p><p>He opens by comparing the computer, fast and idiotic, with the brain, slow and brilliant, warning that overuse of the former is making people stop using the latter. He says the brain equals about 15,000 state-of-the-art computers and that everyone is a genius, &quot;some deep down&quot;. He recalls that a journalist from Folha de Londrina put on the front page his remark that Brazil has millions of pupils and very few students: a pupil attends classes, which is collective and passive; a student studies, which is solitary and active.</p><p>Studying, for him, means only writing by hand: faced with a text, note down what matters as if preparing a cheat sheet, because the recording happens in the act of writing. Typing or colour highlighting does not count; he tells of a friend who kept all his notes on a laptop and improved once he started writing. Music must be instrumental only, because lyrics invade the left hemisphere. He tells the story of a mother whose daughter &quot;studied in the morning&quot; and explains that from middle school on, classes are for understanding and learning happens at home. He presents his three books, for students, parents and teachers, and the idea that intelligence, talent and vocation are learned, on a &quot;ladder of intelligence&quot; with low steps.</p><p>He cites Finland, with classes in the morning and study in the afternoon, criticizes schools for creating hatred of reading with Dom Casmurro, and says he became a reader at nine in Italy with the first volume of the Urania science-fiction series, and a physicist because of Arthur C. Clarke. He explains how information moves from the limbic system to the cortex during REM sleep, using the example that spiders are not insects, and why people remember the teacher&#x27;s joke but not the lesson. He ends with the practical rule: those with morning classes study in the afternoon without napping first, those with evening classes go to bed half an hour later, as he did during his physics degree at USP, and the right thing to tell a child is &quot;go study because you had class today&quot;, not &quot;because you have a test tomorrow&quot;.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

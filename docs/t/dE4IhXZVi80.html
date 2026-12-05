@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Como passar em concursos, vestibulares e Enem , Professor Pierluigi Piazzi</h1>
 <p class="meta">Espaço Desperte-se · 1:39:32 · 24/01/2022 · <a href="https://www.youtube.com/watch?v=dE4IhXZVi80" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2022">2022</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=exams">Provas e concursos</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/dE4IhXZVi80" title="Como passar em concursos, vestibulares e Enem , Professor Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Aula online em que Piazzi lança &#x27;Inteligência em Concursos&#x27; e defende que passa em concursos e vestibulares quem é mais inteligente, não quem sabe mais.</b></p>
 <p>Aula transmitida ao vivo (e depois gravada) em comemoração ao lançamento de &#x27;Inteligência em Concursos&#x27;, quarto livro da coleção Neuroaprendizagem. Piazzi abre contando que começou a dar aula e a programar computadores em 1961 e relata que simulações feitas com dados do antigo exame Cesgranrio/Cescem mostraram que, se só o teste de nível mental contasse, os aprovados seriam praticamente os mesmos. Daí sua tese central: passa no concurso difícil quem é mais inteligente, e inteligência se aprende, subindo um degrau por dia na &#x27;escada da inteligência&#x27;. Ele cita QIs médios de Inglaterra, Japão e Brasil para culpar o sistema educacional brasileiro, e diz que Ritalina e excesso de Facebook emburrecem.</p><p>Em seguida retoma a distinção entre aluno e estudante: assistir aula é coletivo e passivo; estudar é individual e ativo, sempre com lápis na mão. Não existe grupo de estudo, digitar não substitui escrever, sublinhar não adianta e tela que emite luz retém menos que papel. Usa tomografia por pósitrons para explicar que música instrumental ou em língua desconhecida ocupa o hemisfério direito enquanto o esquerdo estuda. Conta o caso de um concurseiro que estudava 14 horas por dia no notebook e passou a reter tudo ao trocar para o caderno, e cita índices de reprovação no exame da OAB como prova de que estudar para a prova não funciona.</p><p>Explica o papel do cerebelo, do sistema límbico (memória temporária, que não sobrevive a uma noite de sono) e do córtex (memória permanente), e como o sono REM transfere o que foi trabalhado ativamente no mesmo dia. Daí as regras: &#x27;aula dada, aula estudada hoje&#x27;, dormir de 6 a 8 horas, cochilo de 15 minutos no almoço, blocos de 30 minutos de estudo com 10 de descanso (sem tela) e no máximo umas quatro horas diárias. Para saber o que é importante, recomenda escrever como se fosse preparar uma cola, como fazia quando chegou ao Brasil aos 12 anos.</p><p>Na sessão de perguntas, desaconselha técnicas de leitura acelerada, elogia xadrez e jogos de estratégia como ginástica mental (com regras trocadas, de preferência), desconfia dos mapas mentais para iniciantes, recomenda leitura por prazer, filmes com áudio e legenda no idioma original para aprender línguas, anotar só palavras-chave, revisão uma semana depois, ensinar colegas e Kumon. Atribui a &#x27;superdotação&#x27; ao ambiente e à curiosidade, dá dicas contra o nervosismo em provas e ao falar em público e anuncia os próximos livros: um sobre aulas inteligentes para escolas e um volume infantil.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

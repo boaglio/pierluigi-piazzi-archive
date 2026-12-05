@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>LINGUA AFIADA - PIERLUIGI PIAZZI - DICA 11 | PROGRAMA JB</h1>
 <p class="meta">Programa JB · 6:18 · 16/08/2011 · <a href="https://www.youtube.com/watch?v=oQYJebTN0wk" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2011">2011</a><a class="tag" href="../index.html?tag=tv">TV</a><a class="tag" href="../index.html?tag=interview">Entrevista</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/oQYJebTN0wk" title="LINGUA AFIADA - PIERLUIGI PIAZZI - DICA 11 | PROGRAMA JB" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Entrevista no quadro Língua Afiada do Programa JB (2011) em que Piazzi aponta três grandes equívocos da educação brasileira, sendo o pior estudar para a prova.</b></p>
 <p>No quadro Língua Afiada do Programa JB, a apresentadora pergunta a Piazzi como vai a educação no Brasil. Ele responde que vai péssima, cita o país em 85º lugar em testes internacionais e diz que índices oficiais de melhora são manipulados. Para mudar, propõe &quot;mudar as regras do jogo&quot; e corrigir três equívocos.</p><p>O primeiro é o mau comportamento em aula, que ele atribui em parte ao ECA ter tirado autoridade do professor. O segundo é a escola criar ódio pela leitura em vez de prazer, como ao dar Iracema a uma criança de 12 anos. O terceiro, &quot;gravíssimo&quot;, é estudar para a prova: quem faz isso tira nota e diploma, mas não aprende. Ele defende estudar pouco, mas todo dia, já que o ritmo de aprendizagem é circadiano: aula, estudo pós-aula (mais importante que a aula) e uma boa noite de sono. Diz que 99% dos alunos brasileiros não sabem estudar e atribui os 91% de reprovação no exame da OAB a cursos feitos só para tirar nota. A apresentadora anuncia uma palestra dele em Santos em 24 de agosto.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>A leitura aumenta seu QI - Pierluigi Piazzi</h1>
 <p class="meta">Gizele Sampaio · 8:12 · 12/04/2022 · <a href="https://www.youtube.com/watch?v=MXDg7ZRwiXo" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2022">2022</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=sci-fi">Ficção científica</a><a class="tag" href="../index.html?tag=reading">Leitura</a><a class="tag" href="../index.html?tag=teachers">Professores</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/MXDg7ZRwiXo" title="A leitura aumenta seu QI - Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Trecho de palestra em que Piazzi pede professores de leitura, não de literatura, e conta como o filho descobriu o prazer de ler.</b></p>
 <p>Trecho de uma palestra (o vídeo começa no meio de uma frase) em que Piazzi afirma que só se sai bem na vida quem lê muito, e por prazer. Propõe mudar uma &quot;regra do jogo&quot;: professores de literatura deveriam virar professores de leitura, porque dar Iracema a uma criança de 12 anos cria ódio pelo livro; seria melhor começar com Harry Potter e chegar a Machado de Assis.</p><p>Conta que aos nove anos, na Itália, um jornaleiro lhe ofereceu o primeiro número de uma coleção de ficção científica, de Arthur C. Clarke, e que não conseguiu mais parar; diz que só sentiu aquilo três vezes na vida, entre elas com ficção científica e leite condensado. Depois narra o caso do filho Adriano, que aos 15 anos dizia odiar ler, depois de um livro escolar sobre as crises místicas de uma galinha. Piazzi pediu que ele não lesse um livro, mas procurasse o seu livro, largando os chatos; na oitava tentativa achou O Hobbit, depois O Senhor dos Anéis, As Brumas de Avalon e Sherlock Holmes. Hoje, diz, ele lê em várias línguas e dirige uma editora. Menciona ainda Eu, Robô, de Asimov, e reclama que o Brasil tem menos livrarias que Buenos Aires.</p><p>Por fim, conta o caso de um corintiano que não lia nem bula de remédio até a irmã lhe dar um livro sobre o Corinthians; passou a ler de tudo e, dois anos depois, publicou um livro de poesias.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

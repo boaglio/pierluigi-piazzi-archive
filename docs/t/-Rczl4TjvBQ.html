@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Pierluigi Piazzi Estudar Melhor e Aumentar Sua Inteligência</h1>
 <p class="meta">Mino Tauro · 43:20 · 08/03/2025 · <a href="https://www.youtube.com/watch?v=-Rczl4TjvBQ" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2025">2025</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=computing">Informática</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/-Rczl4TjvBQ" title="Pierluigi Piazzi Estudar Melhor e Aumentar Sua Inteligência" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra para alunos da Unisa em que Piazzi distingue aluno de estudante, explica o papel do sono na memória e defende a leitura.</b></p>
 <p>Gravada em estúdio para alunos da Unisa, inclusive do ensino a distância, a palestra começa com Piazzi chamando o cérebro humano de &quot;gênio muito lento&quot;, em contraste com o computador eletrônico, &quot;um idiota muito rápido&quot;. Ele sustenta que esse computador biológico é programado pela linguagem: o ser humano pensa porque fala, e quem fala errado pensa errado. Daí a distinção que diz ter dado manchete na Folha de Londrina: &quot;o Brasil tem milhões de alunos e pouquíssimos estudantes&quot;. Assistir aula é passivo e coletivo; estudar é solitário e ativo. A uma mãe que dizia que a filha &quot;estuda de manhã&quot;, respondeu que ela assiste aulas de manhã e vai à escola para entender, não para aprender. Dessa conversa, diz, nasceram seus três livros, para alunos, pais e professores, ligados pela ideia de uma &quot;escada da inteligência&quot; de degraus baixinhos, que se sobe um por dia.</p><p>Citando o PISA, ironiza o fato de o Brasil só ter ficado à frente da Tunísia em 2003 e aponta três equívocos dos alunos: conversar na aula, estudar para a prova e não ler livros. Culpa a TV sempre ligada por acostumar as pessoas a ignorar quem fala. Explica o modelo cerebelo, sistema límbico e córtex: o límbico é como a memória RAM, rascunho que não sobrevive a uma noite, e o córtex é o HD, equivalente a 15 mil computadores, que só grava durante o sono, sobretudo nos episódios de sono REM. Sono, diz, é &quot;cérebro entupido&quot;. Por isso o lema &quot;aula dada, aula estudada hoje&quot;: estudar à tarde a aula da manhã e à noite a da tarde, sem longas sonecas no meio.</p><p>Sobre leitura, afirma que ler aumenta o QI, mesmo que seja Crepúsculo, enquanto TV demais o rebaixa, e cita um psiquiatra inglês segundo o qual o uso compulsivo do MSN reduziria o QI mais que a maconha. Traz ao palco Carlos Eduardo Salvato, o &quot;Duda&quot;, que publicou pela editora de Piazzi seu primeiro livro de programação aos 14 anos. Duda conta que programava em BASIC e linguagem de máquina e que a lógica aprendida lhe serviu na vida profissional. Piazzi contrapõe a computação, que cria, à informática usada sem pensar, critica crases indevidas em placas, que diz corrigir pessoalmente, e cita um estudo japonês sobre fones de ouvido e perda da articulação da fala.</p><p>Repete a história de &quot;As Areias de Marte&quot;, de Arthur C. Clarke, que o fez leitor aos nove anos, aconselha trocar de livro até achar &quot;o seu&quot;, lê o e-mail de Paula, de Salvador, boa aluna e má estudante reprovada nos vestibulares, e conta o caso de um irmão corintiano que virou leitor e poeta por causa de um livro sobre o Corinthians. Encerra observando que, na Unisa, alunos do ensino a distância vão melhor no Enade, porque são obrigados a ser estudantes.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

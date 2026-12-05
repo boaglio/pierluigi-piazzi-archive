@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Palestra de Pierluigi Piazzi</h1>
 <p class="meta">SINPROSP · 1:50:22 · 29/08/2012 · <a href="https://www.youtube.com/watch?v=Y96yI797Ov8" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2012">2012</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a><a class="tag" href="../index.html?tag=teachers">Professores</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Y96yI797Ov8" title="Palestra de Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra no Sinpro-SP no Dia do Professor de 2008 em que Piazzi aponta três problemas da escola brasileira e defende estudo diário e leitura.</b></p>
 <p>Palestra de quase duas horas no Sindicato dos Professores de São Paulo (Sinpro-SP), no Dia do Professor, transmitida ao vivo. Pelas referências (Piazzi diz ter 65 anos e que Arthur C. Clarke morrera meses antes), deve ser de 2008. O diretor do sindicato o apresenta como professor do Anglo Vestibulares, e Piazzi lança ali seu segundo livro, dedicado aos pais, prometendo o terceiro, para professores.</p><p>Ele se apresenta como alguém que trabalha numa &#x27;UTI educacional&#x27; e defende que não é preciso mudar professores, alunos ou famílias, e sim as regras do jogo. Afirma que inteligência, talento e vocação são aprendidos, citando a pesquisa da revista La Recherche sobre signos e QI, e fala da &#x27;escada da inteligência&#x27;: ilimitada no total, mas com degraus diários baixos. Compara médias de QI (Japão 113, Brasil 87) e os resultados do PISA de 2003, em que o Brasil ficou entre os últimos de 41 países.</p><p>Aponta três grandes problemas. O primeiro é a conversa em sala e a perda de autoridade do professor: conta sua experiência desastrosa num colégio novo, defende ficar de pé quando o professor entra, aula de avental, isenção de imposto de renda para professores e fé pública para sua palavra. O segundo é estudar para a prova, e não para aprender, alimentado pelo calendário de provas e por mães que mandam estudar porque há prova amanhã. O terceiro é o analfabetismo funcional, ilustrado pela reza em hebraico que leu no próprio casamento sem entender nada.</p><p>Culpa a TV ligada o tempo todo pela má educação e conta como desliga televisores em público com um controle remoto universal. Explica então a metáfora do cérebro: cerebelo como pedra, sistema límbico como areia (o &#x27;idiota&#x27;), córtex como armazém de placas de concreto (o &#x27;gênio&#x27;, equivalente a 15 mil computadores). A gravação acontece no sono REM, e quem decide o que fica é uma rotina emocional, por isso o professor deve ser um sedutor.</p><p>Conta a história dos quatro engenheiros fundadores do Anglo e o lema &#x27;aula dada, aula estudada hoje&#x27;, ao qual acrescentou a palavra &#x27;hoje&#x27;, e diz que as escolas finlandesas, que visitou, fazem exatamente isso. Pede que professores passem tarefa após toda aula, que escolas públicas sejam de período integral com aula só de manhã, e afirma que a aula presencial, com olho no olho, não pode ser substituída pela tecnologia.</p><p>Critica a TV como &#x27;talidomida do século XX&#x27;, o MSN, que associa a falsos diagnósticos de TDA, e o internetês. Defende que professores de literatura virem professores de leitura, deixando o aluno escolher até achar &#x27;seu livro&#x27;, como fez seu filho Adriano com &#x27;O Hobbit&#x27;. Conta que descobriu a ficção científica aos 9 anos, na Itália, com um livro de Arthur C. Clarke.</p><p>Nas perguntas, declara-se contra as cotas por considerá-las uma forma de racismo, critica o racismo de Monteiro Lobato em &#x27;O Presidente Negro&#x27;, ataca o paternalismo e a &#x27;inclusão digital&#x27; sem inclusão cultural, propõe que pedagogia seja só pós-graduação para quem tem cinco anos de sala de aula e diz que vocabulário amplia a capacidade de pensar.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

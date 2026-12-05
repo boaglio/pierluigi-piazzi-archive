@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>PALESTRA - PROFESSOR PIERLUIGI - PARTE 06</h1>
 <p class="meta">eniactv5 · 9:45 · 2009-12-14 · <a href="https://www.youtube.com/watch?v=X86b2v4TDOU" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2009">2009</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=brain">Brain</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/X86b2v4TDOU" title="PALESTRA - PROFESSOR PIERLUIGI - PARTE 06" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Part 6 of a talk in which Piazzi explains how sleep stores memory and presents the rule &#x27;lesson given, lesson studied today&#x27;.</b></p>
 <p>In this sixth part of a talk, Piazzi explains his memory metaphor. During sleep the brain releases enzymes that turn short-term memory into long-term memory; he says we sleep in order to dream, and dream to maintain the brain. During the day we write &quot;in the sand of the beach&quot;; at night the tide comes in and wipes most of it, while an unconscious mechanism casts a concrete slab of whatever was deeply marked and stores it in the cortex for good. That is why we receive a lot of information but build little knowledge, and why the brain can take in at most about five lessons a day.</p><p>He notes that from a whole lesson students usually remember only the joke, and tells a blonde joke his daughter told him over the phone, predicting it is what the audience will remember most.</p><p>He then describes how the &quot;trick&quot; was discovered in several places: by Toru Kumon in Japan in 1953, in Finland, and by four young engineers who founded a prep course for the Polytechnic School in São Paulo. They found that their March lessons vanished by the next day, but that practice exercises done the same day kept them until the December exam. Hence the slogan &quot;lesson given, lesson studied&quot;, to which Piazzi added &quot;today&quot;: homework must be done before a night passes. For evening courses he suggests doing the work right there, even as a test, because sometimes students must be made to do it.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

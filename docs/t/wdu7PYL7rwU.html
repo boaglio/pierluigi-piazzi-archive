@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>PIERLUIGI PIAZZI FAZ ANÁLISE SOBRE INTELIGÊNCIA</h1>
 <p class="meta">Cortes Palestras [OFICIAL] · 6:55 · 02/07/2021 · <a href="https://www.youtube.com/watch?v=wdu7PYL7rwU" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2021">2021</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=intelligence">Inteligência</a><a class="tag" href="../index.html?tag=parenting">Pais e filhos</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/wdu7PYL7rwU" title="PIERLUIGI PIAZZI FAZ ANÁLISE SOBRE INTELIGÊNCIA" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Trecho de palestra em que Piazzi afirma que inteligência, talento e vocação são aprendidos, citando uma pesquisa francesa sobre astrologia e QI.</b></p>
 <p>Corte de cerca de 7 minutos do início de uma palestra de Piazzi, aparentemente no lançamento de seu segundo livro, &#x27;Estimulando Inteligência&#x27;, dedicado aos pais; ele diz que o primeiro foi dedicado aos alunos e promete o terceiro, para professores, para o começo do ano seguinte. Apresenta sua experiência: deu aula do fundamental à pós-graduação, quatro anos na PUC no curso de formação de terapeutas familiares, e mais de 100 mil alunos no cursinho, que compara a uma UTI para vítimas de erros educacionais.</p><p>Repete a lição que dava aos terapeutas: se você está perdendo o jogo, não mude os jogadores, mude as regras do jogo. Lembra sua ligação com computadores e seu programa na Rádio Eldorado, e conta que uma psicopedagoga questionou desde quando inteligência se aprende.</p><p>Piazzi argumenta que, segundo as neurociências, inteligência, talento e vocação são qualidades aprendidas, às vezes tão cedo que parecem inatas, e que estudos mostram filhos inteligentes de pais inteligentes mesmo quando adotivos. Como exemplo, relata uma pesquisa encomendada pela revista francesa La Recherche para se defender de um processo de astrólogos: nenhum signo se destacou, exceto que os nascidos em capricórnio, aquário e peixes na França tinham QI mais alto. A explicação, diz, é o inverno, que mantém os pais mais tempo em casa com o bebê, dando-lhe mais estímulo. Conclui que nascemos folhas em branco e que ninguém nasce matemático, poeta ou músico.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

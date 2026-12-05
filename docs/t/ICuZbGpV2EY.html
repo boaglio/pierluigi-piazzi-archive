@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Mentes Brilhantes Entrevista: Pierluigi Piazzi</h1>
 <p class="meta">Alberto Dell&#x27;Isola · 2:18:25 · 26/10/2013 · <a href="https://www.youtube.com/watch?v=ICuZbGpV2EY" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2013">2013</a><a class="tag" href="../index.html?tag=interview">Entrevista</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=reading">Leitura</a><a class="tag" href="../index.html?tag=brazil-education">Educação no Brasil</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/ICuZbGpV2EY" title="Mentes Brilhantes Entrevista: Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Longa entrevista ao vivo no Mentes Brilhantes, com Alberto Dell&#x27;Isola e Pirula, sobre os três problemas da educação brasileira e como estudar.</b></p>
 <p>Videocast ao vivo Mentes Brilhantes, apresentado por Alberto Dell&#x27;Isola, campeão brasileiro de memória, com participação do biólogo e youtuber Pirula. Piazzi, aos 70 anos, fala de Araguaína (TO), onde daria palestra no dia seguinte, e diz ter tido cerca de 100 mil alunos de cursinho.</p><p>Ele começa pelo PISA: o Brasil estaria sempre no fundo, à frente apenas da Tunísia em 2003, daí o capítulo &#x27;ainda bem que existe a Tunísia&#x27; de Estimulando Inteligência. Aponta três problemas. O primeiro é achar que a aula serve para aprender: a aula serve para entender, e a aprendizagem ocorre no estudo pós-aula feito no mesmo dia, seguido de uma noite de sono que fixaria as novas ligações neurais. Cita a Finlândia, onde o professor é valorizado e a escola integral usa a tarde para a lição. Ataca o construtivismo e a pedagogia (não as pedagogas), diz que Piaget não era construtivista, critica os PCN por trocar o &#x27;conteudismo&#x27; pelo &#x27;nadismo&#x27; e defende um esqueleto mínimo de pré-requisitos e a tabuada decorada. Conta que repetiu uma prova duas semanas depois e a nota máxima caiu de 7 para 3, e cita bacharéis da São Francisco reprovados na OAB: estudar para a prova põe tudo na &#x27;RAM&#x27;, nunca no &#x27;HD&#x27;.</p><p>O segundo problema é a falta de leitura: a escola cria ódio à leitura impondo clássicos; ele sugere começar por Harry Potter para chegar a Machado de Assis. Conta que seu filho Adriano, que odiava ler, achou o livro dele na oitava tentativa (O Hobbit) e hoje dirige a editora que publica seus livros, e elogia a ideia de uma professora de dar uma &#x27;nota de marketing&#x27; a quem convence colegas a ler. O terceiro é a falta de comportamento: perda da autoridade do professor, laudos de hiperatividade (ele afirma que a doença foi inventada e critica a Ritalina) e dependência de celular, ilustrada por uma escola de cadetes em Campinas. Narra episódios de alunos insolentes e elogia uma escola pública bem cuidada no distrito de Pilar, em Jaguarari (BA).</p><p>Respondendo ao chat, aconselha estudar no máximo meia hora seguida com dez minutos de pausa longe de telas, porque a enzima do crescimento dendrítico se esgotaria; estudar escrevendo, como quem prepara uma cola, prática que diz ter descoberto ao chegar ao Brasil sem falar português; e, para autodidatas, tratar o livro como professor e anotar à mão, sem só sublinhar. Cita o caso real que inspirou Rain Man para distinguir decorar de inteligência e conta de uma aluna que estudava na véspera, formou-se em medicina e desistiu por não saber nada. Relata um mutirão de matemática que reduziu a reprovação num instituto federal, defende anos propedêuticos na universidade como em Bolonha, critica a chamada obrigatória, cotas e políticas &#x27;eleitoreiras&#x27; que reformam o topo e não a base, e propõe que pedagogia seja pós-graduação para quem tenha cinco anos de sala de aula. Dá dicas de prova (nunca deixar em branco, deduzir, como no exemplo de Hertz) e prefere papel ao tablet. No fim, anuncia o livro sobre concursos e oferece seus três livros autografados.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Aprendendo Inteligência Palestra Prof Pierluigi Piazzi (pequeno trecho)</h1>
 <p class="meta">Edna Yay · 7:04 · 23/05/2017 · <a href="https://www.youtube.com/watch?v=mFgALVhDzG8" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2017">2017</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=teachers">Professores</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/mFgALVhDzG8" title="Aprendendo Inteligência Palestra Prof Pierluigi Piazzi (pequeno trecho)" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Trecho de &#x27;Aprendendo Inteligência&#x27; em que Piazzi distingue bom aluno de bom estudante e diz que estudar é individual, ativo e escrito à mão.</b></p>
 <p>Neste trecho de palestra, aparentemente para um público de professores alfabetizadores, Piazzi conta que uma jornalista da Folha de Londrina lhe perguntou por que o sistema educacional brasileiro é um dos piores do mundo. Sua resposta, que virou manchete de primeira página, foi que o Brasil tem milhões de alunos e pouquíssimos estudantes.</p><p>Ele explica que pais, professores e escolas querem bons alunos, isto é, gente que vai bem nas provas, tira boas notas, passa de ano e obtém diploma sem aprender nada. Como exemplo, diz que deu aula para cerca de 100 mil alunos de cursinho pré-vestibular, muitos vindos das melhores escolas de São Paulo com boletim azul, que chegavam &#x27;mentalmente virgens&#x27;.</p><p>A diferença, segundo Piazzi, é que aluno assiste às aulas e estudante estuda. Assistir à aula é coletivo e passivo: numa aula expositiva quem trabalha é o professor. Estudar é o oposto, individual e ativo. Por isso, afirma, não existe grupo de estudos, apenas grupo de trabalho ou de pesquisa. Ele brinca que tinha turmas de 200 alunos e nunca precisou pôr ninguém para fora da sala.</p><p>O conselho prático é que só se estuda escrevendo: ao ler um texto de geografia, pegue lápis e papel e anote tudo o que for importante, como se estivesse preparando uma cola, o que desenvolve o poder de síntese. Ele insiste em escrever à mão e não digitar, porque o que se escreve vai para o &#x27;HD&#x27; do cérebro e o que se digita vai para o do computador.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

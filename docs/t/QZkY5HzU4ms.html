@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Eduque seus filhos para a vida - Pierluigi Piazzi</h1>
 <p class="meta">Saber diverso · 52:19 · 22/04/2015 · <a href="https://www.youtube.com/watch?v=QZkY5HzU4ms" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2015">2015</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=parenting">Pais e filhos</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/QZkY5HzU4ms" title="Eduque seus filhos para a vida - Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Palestra filmada para pais em que Piazzi diagnostica o &quot;estudar para a prova&quot;, explica memória e sono e passa tarefas: estudo diário, menos TV e leitura.</b></p>
 <p>Palestra para pais e educadores de uma escola, gravada para exibição (ele menciona as câmeras ao trocar de caneta). Piazzi, então com 63 anos, abre dizendo que educador é pai e mãe, não o professor, e que o cursinho é a prova cabal de que o sistema educacional não presta. Conta que dá aula desde os 18 anos, já teve cerca de 99.200 alunos no Anglo, programa computadores desde 1961 e escreveu 14 livros de informática.</p><p>Cita o PISA de 2003, em que o Brasil ficou entre os últimos de 41 países, e um QI médio brasileiro de 87 contra 100 dos ingleses. Diz que o problema não são as escolas nem os professores, mas o paradigma: uma cultura em que se estuda para a prova, para tirar nota, e não para aprender. Defende expulsar quem cola, critica a mãe que manda o filho estudar porque tem prova amanhã e lembra o pai que não sabe mais trigonometria: aprender é para sempre.</p><p>Desenhando na lousa, descreve três estruturas: cerebelo (difícil de escrever, impossível de apagar, como andar de bicicleta), sistema límbico (uma memória RAM provisória, o &quot;idiota&quot; que mora em cada um) e córtex (memória enorme e permanente, o &quot;gênio&quot;, equivalente a 5.000 computadores, que levaria quatro séculos para esgotar). O córtex só é reescrito durante o sono, na fase de sonho; sono é cérebro saturado, e a privação de sonho é tortura. À noite, uma rotina emocional decide o que vai para o lixo, por isso o aluno lembra a piada e aprende com professores simpáticos.</p><p>A solução, diz, foi descoberta por quatro engenheiros que fundaram um cursinho há 60 anos: &quot;aula dada, aula estudada&quot;, a que ele acrescenta &quot;hoje&quot;. Quem tem aula de manhã estuda à tarde; quem tem à noite dorme 40 minutos mais tarde, como ele fez ao cursar física na USP à noite. Critica a soneca longa depois do almoço e novelas como Malhação e Rebelde como modelo de escola, contando uma visita de Ana Maria Braga à sua sala de 150 alunos no Dia do Professor.</p><p>Em seguida ataca a TV (&quot;talidomida intelectual&quot;), com piadas sobre infomerciais e Walter Mercado, os games violentos e o MSN, citando um estudo do King&#x27;s College segundo o qual o MSN baixaria o QI o dobro da maconha; recomenda trabalhos manuscritos. Conta o caso de uma família de Barra do Piraí que, sem TV, voltou a ser família. As tarefas: estudar todo dia menos na véspera da prova, reduzir o mundo virtual, remar contra a correnteza como &quot;cúmplice&quot; da escola e criar o prazer de ler. A gravação termina quando ele começa a contar a história do filho que odiava ler.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

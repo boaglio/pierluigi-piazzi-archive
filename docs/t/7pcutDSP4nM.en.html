@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Ernesto Rückert e Pierluigi Piazzi</h1>
 <p class="meta">Alberto Dell&#x27;Isola · 2:11:25 · 2013-11-09 · <a href="https://www.youtube.com/watch?v=7pcutDSP4nM" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2013">2013</a><a class="tag" href="../en.html?tag=interview">Interview</a><a class="tag" href="../en.html?tag=computing">Computing</a><a class="tag" href="../en.html?tag=sci-fi">Science fiction</a><a class="tag" href="../en.html?tag=intelligence">Intelligence</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/7pcutDSP4nM" title="Ernesto Rückert e Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>2013 Hangout hosted by Alberto Dell&#x27;Isola in which Piazzi and physicist Ernesto Rückert discuss cosmology, Einstein, science fiction, quantum mysticism and education.</b></p>
 <p>A live Google Hangout hosted by memory champion Alberto Dell&#x27;Isola, with two guests: physicist Ernesto Rückert, a retired UFV professor and vice-principal of an Anglo school in Viçosa, and Piazzi, who appears only as a photo because of a shaky rural internet connection. Piazzi introduces himself as a physicist and chemist, a former professor at USP&#x27;s Polytechnic School and in computing courses, and says he admires Rückert, who in turn says he promotes Piazzi&#x27;s books in his own talks. Early on Piazzi cites Finland, which he says sends its top 10% of students into teaching, in contrast with Brazil&#x27;s &quot;tragic&quot; situation.</p><p>Much of the programme is Rückert explaining the difference between astronomy, astrophysics and cosmology, the Big Bang as an expansion of space, the cosmic background radiation, how elements form in stars, black holes and the unification of forces. Piazzi adds comments and anecdotes: he separates genius from intelligence, saying Einstein was a genius for breaking with prejudice but needed help with the mathematics; he tells how Gamow joined Alpher and Bethe&#x27;s paper just for the alpha-beta-gamma pun; he explains Star Trek&#x27;s warp with the image of two rolled-up sheets of paper; and he says the &quot;God particle&quot; (Higgs boson) was originally the &quot;goddamn particle&quot;.</p><p>On teleportation, Piazzi recalls the horror comics he found on arriving in Brazil in 1954, including the story later filmed as The Fly, and argues that real teleportation would need a computer the size of the universe and would, philosophically, kill a person and create a new one with their memories. He suggests radioing the &quot;recipe&quot; of a being as a way of interstellar contact. He criticises colonising Mars as an escape and argues for curbing population growth, quoting Buckminster Fuller (Earth as a ship with only crew). He recommends The Selfish Gene (Dawkins), The Naked Ape (Desmond Morris) and The Dragons of Eden (Carl Sagan).</p><p>When Rückert criticises the &quot;quantum mysticism&quot; of The Secret, Piazzi says the mind is a process, not an object: learning grows dendrites and new connections, so it changes the brain&#x27;s hardware and raises intelligence. He cites James Randi&#x27;s one-million-dollar prize that nobody has claimed. On alien life, he answers Fermi&#x27;s paradox with the image of Easter Island: others exist, but they are too far away.</p><p>At the end, on science teaching, Piazzi agrees with the rediscovery method Rückert describes but defends the university entrance exam if well designed, citing Cescem&#x27;s practical lab tests and a simulation in which the mental-ability test alone selected nearly the same candidates. He calls the Enem incompetent and demagogic. He praises Bertrand Russell, says philosophy is moving towards physics, and mentions the book he is writing with Dell&#x27;Isola.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>

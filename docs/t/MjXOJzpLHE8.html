@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../index.html">← Voltar à lista</a></p>
 <h1>Como passar em concursos vestibulares e Enem Professor Pierluigi Piazzi</h1>
 <p class="meta">Veritas Vos Liberabit · 1:39:27 · 25/01/2018 · <a href="https://www.youtube.com/watch?v=MjXOJzpLHE8" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></p>
+<span class="tags"><a class="tag" href="../index.html?tag=2018">2018</a><a class="tag" href="../index.html?tag=talk">Palestra</a><a class="tag" href="../index.html?tag=study-methods">Como estudar</a><a class="tag" href="../index.html?tag=exams">Provas e concursos</a><a class="tag" href="../index.html?tag=brain">Cérebro</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/MjXOJzpLHE8" title="Como passar em concursos vestibulares e Enem Professor Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Resumo</h2>
+<h2 id="summary">Resumo</h2>
 <p><b>Aula online de lançamento do livro &quot;Inteligência em Concursos&quot; em que Piazzi diz que passa quem é mais inteligente e ensina a subir a &quot;escada da inteligência&quot;.</b></p>
 <p>Aula transmitida ao vivo pela internet, com perguntas enviadas por escrito, para lançar &quot;Inteligência em Concursos&quot;, quarto volume da coleção Neuroaprendizagem. Piazzi, aos 70 anos, conta que começou a dar aula e a programar computadores em 1961 e que, num mainframe da USP, soube de simulações do antigo exame de seleção para medicina: se só o teste de nível mental contasse, os aprovados seriam praticamente os mesmos. Daí sua tese: em vestibulares e concursos difíceis passa quem é mais inteligente, não quem sabe mais. Resolve na tela um teste de QI, mostrando a eliminação de alternativas.</p><p>Como, segundo ele, inteligência se aprende, propõe a &quot;escada da inteligência&quot;: um degrau por dia. Diz que Ritalina e mais de uma hora diária de Facebook emburrecem e compara QIs médios: Inglaterra 100, Japão 113, Brasil 87, prova de que o sistema educacional brasileiro faz descer a escada. A causa é confundir aluno com estudante: assistir aula é coletivo e passivo, estudar é solitário e ativo, sempre escrevendo à mão, como quem prepara uma cola. Usa a tomografia por emissão de pósitrons (PET) para explicar que escrever acende mais regiões do cérebro que digitar e que música sem letra num idioma conhecido ocupa o hemisfério direito. Conta o amigo que estudava 14 horas por dia lendo e digitando no notebook e mudou ao passar tudo para o caderno, e afirma que ler numa tela que emite luz rende menos de 30% da retenção do papel.</p><p>Cita as taxas de reprovação no exame da OAB, inclusive entre formados do Largo São Francisco, como efeito de estudar para a prova. Explica cerebelo, sistema límbico (memória provisória que não sobrevive a uma noite de sono) e córtex (equivalente a 15.000 computadores), com o exemplo da aranha e da formiga desenhadas a lápis no mesmo dia, gravadas durante o sono REM. Recomenda 8 horas de sono, cochilo de 15 minutos, &quot;aula dada, aula estudada hoje&quot; e blocos de meia hora de estudo com 10 minutos de descanso sem tela, num total de 3 a 4 horas; lembra que cursou física na USP à noite, dormindo meia hora mais tarde. Elogia o modelo finlandês e apresenta os livros: azul (alunos), vermelho (pais), verde (professores) e o novo, para autodidatas.</p><p>Nas perguntas, diz que não há atalho (o savant de Rain Man decorava livros sem entendê-los), que xadrez e jogos de estratégia ajudam, que ler por prazer é indispensável, e propõe estudar no máximo 4 a 5 horas por dia, alternar matérias, revisar após uma semana, anotar só palavras-chave e desconfiar de mapas mentais. Conta como, recém-chegado da Itália aos 12 anos, descobriu a cola e passou a prepará-las sem usar, aprendeu inglês lendo Asimov e associou um telefone de socorro da BR-116 a uma piada para memorizá-lo. Atribui a inteligência mais alta de nascidos no inverno francês ao estímulo dos pais, não aos astros, dá dicas contra o nervosismo ao falar em público e anuncia dois livros: &quot;Criando Aulas Inteligentes&quot; e um volume para crianças.</p>
 <p class="note">Resumo escrito com IA a partir da transcrição automática.</p>

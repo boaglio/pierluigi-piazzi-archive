@@ -45,6 +45,23 @@ details p{margin:8px 0}
 .transcript a.ts{font-variant-numeric:tabular-nums;font-size:13px;text-decoration:none;margin-right:6px}
 .meta{color:var(--muted);font-size:14px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font:inherit;font-size:12px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--fg)}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line);margin:12px 0 8px}
+.filters input[type=search]{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);color:var(--fg)}
+.filters input[type=search]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.fgroup{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:8px}
+.fgroup b{font-size:12px;color:var(--muted);font-weight:600;min-width:72px}
+.fgroup .tag small{opacity:.7;margin-left:3px}
+.fstatus{display:flex;gap:12px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.fstatus button{font:inherit;font-size:13px;color:var(--accent);background:none;border:0;cursor:pointer;padding:0}
+.fstatus button[hidden]{display:none}
+.empty{color:var(--muted);font-style:italic}
+tr[hidden],section[hidden],.empty[hidden]{display:none}
 @media (max-width:640px){th:nth-child(1),td:nth-child(1){display:none}h1{font-size:24px}header img{width:120px}}
 </style>
 </head>
@@ -55,8 +72,9 @@ footer{margin-top:40px;color:var(--muted);font-size:13px}
 <p><a href="../en.html">← Back to the list</a></p>
 <h1>Neuroprendizado - Palestra do Professor Pierluigi Piazzi</h1>
 <p class="meta">Augusto G. Rocha · 58:49 · 2017-03-21 · <a href="https://www.youtube.com/watch?v=HOB7c8Jckww" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+<span class="tags"><a class="tag" href="../en.html?tag=2017">2017</a><a class="tag" href="../en.html?tag=talk">Talk</a><a class="tag" href="../en.html?tag=study-methods">Study methods</a><a class="tag" href="../en.html?tag=parenting">Parenting</a><a class="tag" href="../en.html?tag=brain">Brain</a></span>
 <div class="player"><iframe src="https://www.youtube-nocookie.com/embed/HOB7c8Jckww" title="Neuroprendizado - Palestra do Professor Pierluigi Piazzi" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
-<h2>Summary</h2>
+<h2 id="summary">Summary</h2>
 <p><b>Talk for parents, around 2006, in which Piazzi explains memory recording during sleep and urges daily study, less screen time and reading.</b></p>
 <p>An hour-long talk for the parents and educators of a school, given around 2006 (Piazzi says he is 63), illustrated with drawings on a whiteboard. He opens by stating that teachers are not educators, since upbringing comes from home, and that the cram school (cursinho), where he teaches at Anglo, is proof that the Brazilian school system does not work. He says he has had about 99,200 students and has worked with computers since 1961, having written 14 computing books.</p><p>He cites the 2003 PISA exam, in which Brazil ranked near the bottom of 41 countries, and an average IQ of 87 in Brazil against 100 in England and 113 in Japan. For him the single cause is cultural: Brazilian students study for the test rather than to learn, cramming the night before and forgetting afterwards. So he asks parents never again to let their children study for the test, and says the rules of the game must change, not the players.</p><p>He then draws the brain in three parts: the cerebellum, where writing is hard and erasing impossible (like riding a bicycle); the limbic system, a provisional RAM, the &#x27;idiot&#x27; who lives in everyone; and the cortex, a huge hard drive he compares to a network of 5,000 computers, the &#x27;genius&#x27;. The cortex is rewired only during sleep, in the paradoxical sleep or dreaming phase, when part of the day&#x27;s draft is thrown away. What stays is decided by an emotional routine, which is why students remember the teacher&#x27;s joke and not the lesson, and why teachers must be likeable.</p><p>The solution, he says, was found by four engineers who founded a cram school: &#x27;lesson taught, lesson studied today&#x27;, that is, study a little but every day, before a night&#x27;s sleep. He recalls studying physics at USP at night and reviewing after class, and advises switching off the TV and avoiding long afternoon naps.</p><p>The second part attacks television, which he calls &#x27;the intellectual thalidomide of the 20th century&#x27;, with examples of absurd infomercials and Walter Mercado, as well as violent games and MSN. He cites a King&#x27;s College study claiming compulsive MSN use lowers IQ twice as much as marijuana, and tells of a mother in Barra do Piraí whose family improved after four months without TV. He also describes Ana Maria Braga&#x27;s TV crew visiting his classroom on Teachers&#x27; Day.</p><p>Finally he turns to reading for pleasure: his son Adriano, who hated reading, discovered &#x27;The Hobbit&#x27;, devoured &#x27;The Lord of the Rings&#x27; and now runs a publishing house. The advice is to drop boring books until you find &#x27;your book&#x27;. He sums up the three tasks: build a daily study habit, cut back on electronic media and create a love of reading, since intelligence will be the scarcest commodity of the century.</p>
 <p class="note">AI-written summary based on the automatic transcript.</p>
