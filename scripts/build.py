@@ -277,7 +277,12 @@ def transcript_page(r, T, lang):
 
 def main():
     rows, updated = load()
-    os.makedirs(os.path.join(ROOT, "docs", "t"), exist_ok=True)
+    tdir = os.path.join(ROOT, "docs", "t")
+    os.makedirs(tdir, exist_ok=True)
+    wanted = {tpage(r, lang)[2:] for r in rows for lang in TXT}
+    for fn in os.listdir(tdir):  # drop pages of videos no longer in the archive
+        if fn.endswith(".html") and fn not in wanted:
+            os.remove(os.path.join(tdir, fn))
     for lang, T in TXT.items():
         for r in rows:
             with open(os.path.join(ROOT, "docs", tpage(r, lang)), "w", encoding="utf-8") as f:
